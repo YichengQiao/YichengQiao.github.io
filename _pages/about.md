@@ -27,6 +27,7 @@ redirect_from:
   <div class="kicker">Desktop agents &amp; computer vision</div>
   <h1>Yicheng Qiao</h1>
   <p id="about-me">I build software that lets people control a desktop by voice. When someone says “change the title,” how can an assistant show them exactly which field it will edit?</p>
+  <p class="note"><strong>Michigan State University (MSU)</strong> · Computer Science (AI) PhD program — quit</p>
   <nav class="links" aria-label="Research and code">
     <a href="https://github.com/YichengQiao">GitHub</a>
     <a href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar</a>
