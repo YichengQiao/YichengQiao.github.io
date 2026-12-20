@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Yicheng Qiao — AI Agents, Startups &amp; OPC</title>
+  <meta name="description" content="Yicheng Qiao builds AI agents and explores AI startups and one-person companies. Projects, open source and earlier research on multimodal training.">
+  <link rel="canonical" href="https://yichengqiao.github.io/">
+  <link rel="alternate" hreflang="zh-CN" href="https://yichengqiao.github.io/zh/">
+  <link rel="alternate" hreflang="en" href="https://yichengqiao.github.io/">
+  <meta property="og:title" content="Yicheng Qiao">
+  <meta property="og:description" content="AI agents, startups and one-person companies.">
+  <meta property="og:image" content="https://yichengqiao.github.io/images/yicheng-qiao.jpg">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yichengqiao.github.io/">
+  <link rel="icon" type="image/svg+xml" href="media/mark.svg">
+  <link rel="preload" href="media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="theme.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#about-me">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5-11-5Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9.3 9.3 0 1 1 10 3a8 8 0 0 0 11 11Z"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
+  </svg>
+  <header class="wrap">
+    <a class="monogram" href="#top" aria-label="Yicheng Qiao home">YQ<span>.</span></a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#open-source">Open source</a>
+      <a href="#research">Papers</a>
+    </nav>
+    <a class="language" href="./zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
+    <button id="theme" hidden type="button" aria-label="Switch color theme">
+      <svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg>
+    </button>
+  </header>
+  <main class="wrap" id="about-me">
+    <div class="intro">
+      <div class="bio">
+        <p class="eyebrow"><img src="media/mark.svg" width="23" height="23" alt="">AI agents · AI startups · AI OPC</p>
+        <h1>Yicheng <em>Qiao</em><span>.</span></h1>
+        <p class="lead">I build AI agents and explore what it takes to run a one-person AI startup. Right now, I’m working on voice control for desktop apps and helping agents recover from mistakes.</p>
+        <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>Michigan State University (MSU) · CS (AI) PhD — quit</span></p>
+        <nav class="social" aria-label="Contact and profiles">
+          <a href="https://github.com/YichengQiao"><img src="media/github.svg" alt="">GitHub</a>
+          <a href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en"><img src="media/scholar.svg" alt="">Google Scholar</a>
+          <a href="https://x.com/Yicheng_Qiao" aria-label="X, @Yicheng_Qiao"><img src="media/x.svg" alt="">@Yicheng_Qiao</a>
+          <a href="mailto:yichengqiao21@gmail.com"><svg aria-hidden="true"><use href="#mail"/></svg>Email</a>
+        </nav>
+      </div>
+      <div class="portrait">
+        <div class="print"><img src="media/portrait.webp" width="896" height="1008" alt="Yicheng Qiao in a black jacket among autumn trees" fetchpriority="high"></div>
+      </div>
+    </div>
+    <section id="projects">
+      <div class="heading"><h2>Selected projects</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a></div>
+      <div class="projects">
+        <a class="project" href="https://github.com/YichengQiao/AirPilot">
+          <div class="art"><img src="media/airpilot.webp" width="1500" height="670" alt=""></div>
+          <h3>AirPilot <svg><use href="#arrow"/></svg></h3>
+          <p>Choose a Windows app and say what you want to do in English or Chinese. AirPilot highlights the control so you can check it before it acts.</p>
+        </a>
+        <a class="project" href="https://github.com/YichengQiao/agentic-data-factory">
+          <div class="art"><img src="media/factory.webp" width="1500" height="670" alt=""></div>
+          <h3>Agentic Data Factory <svg><use href="#arrow"/></svg></h3>
+          <p>Replay the same sequence of tool calls before and after training to see where an agent gets stuck and whether it can recover.</p>
+        </a>
+      </div>
+    </section>
+    <section id="open-source">
+      <div class="heading"><h2>Open source</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged PRs <svg><use href="#arrow"/></svg></a></div>
+      <div class="contributions">
+        <article><h3>DeskDive</h3><p>Two windows can share a title. I changed the retry logic to check that the title still identifies one window before switching to it.</p>
+          <a href="https://github.com/lymvista/DeskDive/pull/204">Window selection #204 <svg><use href="#arrow"/></svg></a>
+        </article>
+        <article><h3>SoduWork</h3><p>I fixed image saves on drives that reject hard links and ZIP exports that move files between different filesystems.</p>
+          <a href="https://github.com/mdiri-ai/SoduWork/pull/1589">Image saves #1589 <svg><use href="#arrow"/></svg></a>
+          <a href="https://github.com/mdiri-ai/SoduWork/pull/1574">ZIP exports #1574 <svg><use href="#arrow"/></svg></a>
+        </article>
+      </div>
+    </section>
+    <section id="research">
+      <div class="heading" id="research-interest"><h2>Earlier research</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar <svg><use href="#arrow"/></svg></a></div>
+      <p id="publications">I previously trained multimodal models for assisted driving. We combined video from inside and outside the car with driver pose data so one model could recognize driver behavior and interpret traffic at the same time.</p>
+      <div class="papers">
+        <a href="https://arxiv.org/abs/2504.02264">MMTL-UniAD · CVPR 2025 <svg><use href="#arrow"/></svg></a>
+        <a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net · IEEE T-ITS 2025 <svg><use href="#arrow"/></svg></a>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Yicheng Qiao <i>·</i> Beijing, China</span>
+    <a href="mailto:yichengqiao21@gmail.com">yichengqiao21@gmail.com</a>
+    <a class="back" href="#top">Back to top <svg><use href="#up"/></svg></a>
+  </footer>
+</body>
+</html>
