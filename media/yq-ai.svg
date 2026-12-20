@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="YQ AI">
+  <rect width="36" height="36" rx="6.5" fill="#142f29"/>
+  <g fill="#fffdf3">
+    <path d="M3 4h4.3L10 8.9 12.7 4H17l-5 8.1V17H8v-4.9Z"/>
+    <circle cx="26" cy="10.5" r="4.8" stroke="#fffdf3" stroke-width="3.6" fill="none"/>
+    <path d="M25.6 11.6h4.1l4.3 5.9h-4.2Z"/>
+  </g>
+  <g fill="#ff9656">
+    <path fill-rule="evenodd" d="M3 32l5-13h4l5 13h-4.1l-.7-2.2H7.8L7.1 32Zm7-9.3-1.45 4.2h2.9Z"/>
+    <path d="M20 19h12v3.25h-4v6.5h4V32H20v-3.25h4v-6.5h-4Z"/>
+  </g>
+</svg>
