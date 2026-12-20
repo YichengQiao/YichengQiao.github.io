@@ -46,7 +46,7 @@ redirect_from:
   <h2>Open source</h2>
   <p><strong>DeskDive.</strong> Two windows can share a title. When Windows refused to activate a window by ID, a retry could bring the wrong one forward. My <a href="https://github.com/lymvista/DeskDive/pull/204">fix for window selection</a> checks that the title still points uniquely to the intended window.</p>
   <p><strong>SoduWork.</strong> A generated image could be ready while the app still reported failure. I <a href="https://github.com/mdiri-ai/SoduWork/pull/1589">fixed the save operation</a> for drives that reject hard links and <a href="https://github.com/mdiri-ai/SoduWork/pull/1574">fixed ZIP exports across filesystems</a>.</p>
-  <p class="note"><a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged&amp;type=pullrequests">All merged contributions on GitHub →</a></p>
+  <p class="note"><a href="https://github.com/YichengQiao/YichengQiao#merged-contributions">Selected fixes and tests</a> · <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged&amp;type=pullrequests">All merged pull requests →</a></p>
   <h2 id="research-interest">Research</h2>
   <p>My background is in data science. I’m interested in how visual and numerical data can help us understand human movement and physical activity. My computer vision work also includes <a href="https://github.com/YichengQiao/SeMask-Mask2Former">semantic segmentation of aerial imagery</a>.</p>
   <p>In mathematics, I use Lean to check a <a href="https://github.com/YichengQiao/erdos307-lean">lower bound of 61 distinct primes for Erdős problem 307</a>. I also study <a href="https://github.com/YichengQiao/hypercube-c4-density">how many edges a hypercube can retain without a four-cycle</a>.</p>
