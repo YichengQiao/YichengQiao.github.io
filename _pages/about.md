@@ -31,7 +31,6 @@ redirect_from:
   <nav class="links" aria-label="Research and code">
     <a href="https://github.com/YichengQiao">GitHub</a>
     <a href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar</a>
-    <a href="/assets/CV_Yicheng_Qiao.pdf">Curriculum vitae</a>
   </nav>
   <h2>Selected projects</h2>
   <div class="work">

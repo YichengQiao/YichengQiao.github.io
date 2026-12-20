@@ -1,9 +1,5 @@
 # main links links
-main:
-  - title: "CV"
-    url: /assets/CV_Yicheng_Qiao.pdf
-  - title: "Photoblog"
-    url: /portfolio/
+main: []
     
 # - title: "Publications"
 #   url: /publications/
