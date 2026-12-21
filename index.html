@@ -17,8 +17,9 @@
   <link rel="apple-touch-icon" href="media/yq-ai-180.png" sizes="180x180">
   <link rel="preload" href="media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=portfolio1">
   <script src="theme.js"></script>
+  <script defer src="showcase.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">Skip to content</a>
@@ -61,39 +62,178 @@
       </div>
     </div>
     <section id="projects">
-      <div class="heading"><h2>Selected projects</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">All repositories <svg><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>Selected projects</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       <div class="projects">
-        <a class="project" href="https://github.com/YichengQiao/AirPilot">
-          <div class="art"><img src="media/airpilot.webp" width="1500" height="670" alt=""></div>
-          <h3>AirPilot <svg><use href="#arrow"/></svg></h3>
-          <p>Choose a Windows app and say what you want to do in English or Chinese. AirPilot highlights the control so you can check it before it acts.</p>
-        </a>
-        <a class="project" href="https://github.com/YichengQiao/agentic-data-factory">
-          <div class="art"><img src="media/factory.webp" width="1500" height="670" alt=""></div>
-          <h3>Agentic Data Factory <svg><use href="#arrow"/></svg></h3>
-          <p>Replay the same sequence of tool calls before and after training to see where an agent gets stuck and whether it can recover.</p>
-        </a>
+        <article class="project">
+          <a class="stage demo" href="media/airpilot-en.mp4" aria-label="Play the 16-second AirPilot demo">
+            <img src="media/airpilot-en.webp" width="1140" height="746" alt="AirPilot highlights the title field in a Windows practice note">
+            <span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 15 9 5 15Z"/></svg>Play demo <small>0:16</small></span>
+          </a>
+          <h3><a href="https://github.com/YichengQiao/AirPilot">AirPilot <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>Ask AirPilot in English or Chinese to edit a title or save a note in a Windows app. AirPilot highlights the target and waits for your approval before it acts.</p>
+        </article>
+        <article class="project">
+          <div class="stage results">
+            <div class="panel-head"><strong>Qwen3.6-27B · <span>E2</span></strong>
+              <a href="https://github.com/YichengQiao/agentic-data-factory/blob/main/docs/EXPERIMENTS.md">Experiment log <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <div class="chart" aria-live="polite" aria-atomic="true">
+              <strong>Tasks completed</strong>
+              <div><span>Base</span><i style="--score:11.67%"></i><b>7/60</b></div>
+              <div><span>SFT</span><i style="--score:75%"></i><b>45/60</b></div>
+              <div><span>SFT + RL</span><i style="--score:76.67%"></i><b>46/60</b></div>
+            </div>
+            <div class="trials" role="group" aria-label="Evaluation set">
+              <button type="button" data-scores="7,45,46,60" data-run="E2" aria-pressed="true">Enterprise sim</button>
+              <button type="button" data-scores="3,62,63,80" data-run="E4" aria-pressed="false" hidden>Office sim</button>
+              <button type="button" data-scores="28,32,29,40" data-run="E3" aria-pressed="false" hidden>τ² subset</button>
+            </div>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/agentic-data-factory">Agentic Data Factory <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>I replay tool calls to see how training changes an agent’s behavior. After fine-tuning, reinforcement learning helped on the enterprise simulation but hurt on the τ² subset.</p>
+        </article>
+        <article class="project">
+          <div class="stage skill">
+            <div class="terminal">
+              <div class="panel-head"><strong><span aria-hidden="true">›_</span> Codex</strong>
+                <button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5v-1a1 1 0 0 0 -1 -1H4a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h1"/></svg><span aria-live="polite">Copy prompt</span></button>
+              </div>
+              <code><b>$tradingagents</b> Review the latest MSFT earnings. Separate reported numbers from estimates and cite the filings.</code>
+            </div>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/tradingagents-skill">TradingAgents for Codex <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>I built a Codex skill that brings the latest TradingAgents research methods into a chat. Ask it to trace a company’s growth back to its filings or compare bull and bear cases.</p>
+        </article>
+        <article class="project">
+          <div class="stage puzzle">
+            <div class="panel-head"><strong>Break every square</strong>
+              <button type="button" class="reset" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Reset</button>
+            </div>
+            <div class="puzzle-main">
+              <svg class="cube" viewBox="0 0 242 206" role="group" aria-label="Cube with 12 edges. Toggle an edge to remove or restore it.">
+                <g data-edge="46" aria-label="Edge 1"><path d="M97 19 97 137"/></g>
+                <g data-edge="67" aria-label="Edge 2"><path d="M97 137 215 137"/></g>
+                <g data-edge="26" aria-label="Edge 3"><path d="M26 186 97 137"/></g>
+                <g data-edge="04" aria-label="Edge 4"><path d="M26 68 97 19"/></g>
+                <g data-edge="45" aria-label="Edge 5"><path d="M97 19 215 19"/></g>
+                <g data-edge="57" aria-label="Edge 6"><path d="M215 19 215 137"/></g>
+                <g data-edge="15" aria-label="Edge 7"><path d="M144 68 215 19"/></g>
+                <g data-edge="37" aria-label="Edge 8"><path d="M144 186 215 137"/></g>
+                <g data-edge="01" aria-label="Edge 9"><path d="M26 68 144 68"/></g>
+                <g data-edge="02" aria-label="Edge 10"><path d="M26 68 26 186"/></g>
+                <g data-edge="13" aria-label="Edge 11"><path d="M144 68 144 186"/></g>
+                <g data-edge="23" aria-label="Edge 12"><path d="M26 186 144 186"/></g>
+                <g class="vertices"><circle cx="26" cy="68" r="5.5"/><circle cx="144" cy="68" r="5.5"/><circle cx="26" cy="186" r="5.5"/><circle cx="144" cy="186" r="5.5"/><circle cx="97" cy="19" r="5.5"/><circle cx="215" cy="19" r="5.5"/><circle cx="97" cy="137" r="5.5"/><circle cx="215" cy="137" r="5.5"/></g>
+              </svg>
+              <div class="counts" aria-live="polite" aria-atomic="true">
+                <div><b>12</b>Edges</div>
+                <div><b>6</b>Squares</div>
+              </div>
+            </div>
+            <p class="hint">Can you keep 9 edges and leave no squares?</p>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/hypercube-c4-density">Square-free hypercubes <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>How many edges can a cube keep without a four-cycle? Try three dimensions above. In eight dimensions, Lean verifies a construction with 682 edges. The open question is whether 683 is possible.</p>
+        </article>
       </div>
+      <dialog aria-labelledby="demo-title">
+        <div class="panel-head"><strong id="demo-title">AirPilot · Windows walkthrough</strong>
+          <form method="dialog"><button aria-label="Close demo" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form>
+        </div>
+        <video controls playsinline preload="none" poster="media/airpilot-en.webp" aria-describedby="demo-summary"></video>
+        <p id="demo-summary">AirPilot previews a title change, waits for approval, updates the note and points to Save. Eight screenshots from a desktop test, two seconds per step.</p>
+      </dialog>
     </section>
     <section id="open-source">
-      <div class="heading"><h2>Open source</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged PRs <svg><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>Open source</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">Merged PRs <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <p class="snapshot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="14" r="3"/><path d="M6 8v8m0-8q0 6 9 6"/></svg><b>13 merged pull requests</b> across 5 external repositories <time datetime="2026-12">As of Dec 2026</time></p>
       <div class="contributions">
-        <article><h3>DeskDive</h3><p>Two windows can share a title. I changed the retry logic to check that the title still identifies one window before switching to it.</p>
-          <a href="https://github.com/lymvista/DeskDive/pull/204">Window selection #204 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <h3><a href="https://github.com/mobile-next/mobile-mcp"><span>mobile-next /</span> mobile-mcp</a></h3>
+          <p>Android sometimes returns XML instead of JSON. I fixed screen inspection for devices that fall back to UiAutomator.</p>
+          <div class="pr-links">
+            <a href="https://github.com/mobile-next/mobile-mcp/pull/623" title="Read Android XML screen dumps" aria-label="mobile-mcp #623 · Read Android XML screen dumps">#623</a>
+          </div>
         </article>
-        <article><h3>SoduWork</h3><p>I fixed image saves on drives that reject hard links and ZIP exports that move files between different filesystems.</p>
-          <a href="https://github.com/mdiri-ai/SoduWork/pull/1589">Image saves #1589 <svg><use href="#arrow"/></svg></a>
-          <a href="https://github.com/mdiri-ai/SoduWork/pull/1574">ZIP exports #1574 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <h3><a href="https://github.com/Bndrwe/bob"><span>Bndrwe /</span> bob</a></h3>
+          <p>I changed how the CAD engine rounds edges on turned parts. It now works on the 2D profile before revolving it, avoiding repeated 3D cuts.</p>
+          <div class="pr-links">
+            <a href="https://github.com/Bndrwe/bob/pull/82" title="Round the lathe profile" aria-label="bob #82 · Round the lathe profile">#82</a>
+            <a href="https://github.com/Bndrwe/bob/pull/105" title="Scale bevel tolerances" aria-label="bob #105 · Scale bevel tolerances">#105</a>
+            <a href="https://github.com/Bndrwe/bob/pull/80" title="Split failed batches" aria-label="bob #80 · Split failed batches">#80</a>
+            <a href="https://github.com/Bndrwe/bob/pull/78" title="Limit insets on thin outlines" aria-label="bob #78 · Limit insets on thin outlines">#78</a>
+            <a href="https://github.com/Bndrwe/bob/pull/68" title="Keep the edges of PNG previews" aria-label="bob #68 · Keep the edges of PNG previews">#68</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/nexu-io/opentv"><span>nexu-io /</span> opentv</a></h3>
+          <p>I fixed MCP setup on Windows when a long backup path prevented the installer from setting private file permissions.</p>
+          <div class="pr-links">
+            <a href="https://github.com/nexu-io/opentv/pull/696" title="Support long snapshot paths on Windows" aria-label="opentv #696 · Support long snapshot paths on Windows">#696</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/lymvista/DeskDive"><span>lymvista /</span> DeskDive</a></h3>
+          <p>If switching windows by ID fails, the agent now checks that the title uniquely identifies its target before trying again.</p>
+          <div class="pr-links">
+            <a href="https://github.com/lymvista/DeskDive/pull/204" title="Avoid switching to a same-title window" aria-label="DeskDive #204 · Avoid switching to a same-title window">#204</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/205" title="Preserve HUD settings" aria-label="DeskDive #205 · Preserve HUD settings">#205</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/206" title="Correct Windows setup commands" aria-label="DeskDive #206 · Correct Windows setup commands">#206</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/207" title="Reset the Gemini test deadline" aria-label="DeskDive #207 · Reset the Gemini test deadline">#207</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/mdiri-ai/SoduWork"><span>mdiri-ai /</span> SoduWork</a></h3>
+          <p>I fixed image saves on drives without hard links and ZIP exports that cross filesystems.</p>
+          <div class="pr-links">
+            <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" title="Save images without hard links" aria-label="SoduWork #1589 · Save images without hard links">#1589</a>
+            <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" title="Handle busy workers and ZIP exports" aria-label="SoduWork #1574 · Handle busy workers and ZIP exports">#1574</a>
+          </div>
         </article>
       </div>
     </section>
     <section id="research">
-      <div class="heading" id="research-interest"><h2>Earlier research</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar <svg><use href="#arrow"/></svg></a></div>
-      <p id="publications">I previously trained multimodal models for assisted driving. We combined video from inside and outside the car with driver pose data so one model could recognize driver behavior and interpret traffic at the same time.</p>
+      <div class="heading" id="research-interest"><h2>Selected papers</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <p id="publications">My earlier research focused on training multimodal models to understand what happens inside a car and on the road around it.</p>
       <div class="papers">
-        <a href="https://arxiv.org/abs/2504.02264">MMTL-UniAD · CVPR 2025 <svg><use href="#arrow"/></svg></a>
-        <a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net · IEEE T-ITS 2025 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <div><span class="venue">CVPR · 2025</span><h3><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">MMTL-UniAD <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>We trained one model to recognize driver behavior, emotion, vehicle maneuvers and traffic conditions together. Two branches separate what the tasks share from what each needs on its own.</p>
+            <div class="resources">
+              <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">Paper</a>
+              <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">Code</a>
+              <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">Architecture</a>
+              <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 citations">Cited by 34</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div><span class="venue">IEEE TCSS · 2024</span><h3><a href="https://doi.org/10.1109/TCSS.2024.3411486">FMDNet <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>We combined road images with speed, acceleration and vehicle orientation to classify driving behavior. FMDNet achieved a 99.0% F1 score on UAH-DriveSet.</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/TCSS.2024.3411486">Paper</a>
+              <a href="https://github.com/Wenzhuo-Liu/FMDNet">Code</a>
+              <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">Architecture</a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 38 citations">Cited by 38</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div><span class="venue">IEEE T-ITS · 2025</span><h3><a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>We trained UMD-Net to adjust the weight of each input as the scene changes. It reached 95.31% accuracy on the traffic context task in AIDE.</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/TITS.2025.3556852">Paper</a>
+              <a href="https://github.com/YichengQiao/UDM-Net">Code</a>
+              <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 citations">Cited by 13</a>
+            </div>
+          </div>
+        </article>
       </div>
+      <p class="source-note">Citation counts from OpenAlex, December 2026.</p>
     </section>
   </main>
   <footer class="wrap">

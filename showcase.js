@@ -1,0 +1,130 @@
+const chinese = document.documentElement.lang === 'zh-CN';
+
+function setupVideo() {
+  const dialog = document.querySelector('#projects dialog');
+  if (!dialog?.showModal) return;
+  const link = document.querySelector('.demo');
+  const video = dialog.querySelector('video');
+  link.setAttribute('aria-haspopup', 'dialog');
+  link.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    dialog.showModal();
+    if (!video.src) video.src = link.href;
+    video.play().catch(() => {
+      if (video.error && dialog.open) location.assign(link.href);
+    });
+  });
+  dialog.addEventListener('click', event => {
+    if (event.target === dialog) dialog.close();
+  });
+  dialog.addEventListener('close', () => {
+    video.pause();
+    video.currentTime = 0;
+  });
+}
+
+function setupTrials() {
+  const trials = document.querySelectorAll('[data-scores]');
+  const rows = document.querySelectorAll('.chart div');
+  const run = document.querySelector('.results .panel-head strong span');
+  for (const button of trials) {
+    button.hidden = false;
+    button.addEventListener('click', () => {
+      const scores = button.dataset.scores.split(',').map(Number);
+      const total = scores.pop();
+      run.textContent = button.dataset.run;
+      for (const other of trials) other.setAttribute('aria-pressed', other === button);
+      rows.forEach((row, i) => {
+        row.querySelector('i').style.setProperty('--score', 100 * scores[i] / total + '%');
+        row.querySelector('b').textContent = scores[i] + '/' + total;
+      });
+    });
+  }
+}
+
+function setupCopy() {
+  const button = document.querySelector('.copy');
+  if (!navigator.clipboard?.writeText) return;
+  const code = document.querySelector('.terminal code');
+  const label = button.querySelector('span');
+  const initial = label.textContent;
+  let timer;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      label.textContent = chinese ? '已复制' : 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      label.textContent = chinese ? '已选中，请复制' : 'Selected — copy manually';
+    }
+    clearTimeout(timer);
+    timer = setTimeout(() => { label.textContent = initial; }, 2000);
+  });
+}
+
+function setupCube() {
+  // A four-cycle in Q3 is exactly one of its six square faces.
+  const faces = [
+    ['01', '13', '23', '02'], ['45', '57', '67', '46'],
+    ['01', '15', '45', '04'], ['23', '37', '67', '26'],
+    ['02', '26', '46', '04'], ['13', '37', '57', '15']
+  ];
+  const edges = [...document.querySelectorAll('[data-edge]')];
+  const [edgeCount, squareCount] = document.querySelectorAll('.counts b');
+  const reset = document.querySelector('.reset');
+  const hint = document.querySelector('.hint');
+  const initial = chinese ? '点击移除边，试着留下 9 条边和 0 个正方形。' : 'Tap edges to leave 9 edges and no squares.';
+  const removed = new Set();
+
+  function update() {
+    const squares = faces.filter(face => face.every(key => !removed.has(key))).length;
+    const remaining = edges.length - removed.size;
+    for (const edge of edges) edge.setAttribute('aria-pressed', !removed.has(edge.dataset.edge));
+    edgeCount.textContent = remaining;
+    squareCount.textContent = squares;
+    if (squares) {
+      hint.textContent = initial;
+    } else if (remaining === 9) {
+      hint.textContent = chinese ? '成功！9 条边就是三维立方体的上限。' : 'Solved! 9 is the maximum for a cube.';
+    } else {
+      hint.textContent = chinese ? '所有正方形都消除了。试着再加回几条边。' : 'No squares left. Try adding some edges back.';
+    }
+  }
+
+  for (const edge of edges) {
+    const hit = edge.firstElementChild.cloneNode();
+    hit.classList.add('hit');
+    edge.append(hit);
+    edge.setAttribute('role', 'button');
+    edge.setAttribute('tabindex', '0');
+    function toggle() {
+      const key = edge.dataset.edge;
+      if (!removed.delete(key)) removed.add(key);
+      update();
+    }
+    edge.addEventListener('click', toggle);
+    edge.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        if (!event.repeat) toggle();
+      }
+    });
+  }
+  reset.hidden = false;
+  reset.addEventListener('click', () => {
+    removed.clear();
+    update();
+  });
+  update();
+}
+
+setupVideo();
+setupTrials();
+setupCopy();
+setupCube();

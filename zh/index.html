@@ -17,8 +17,9 @@
   <link rel="apple-touch-icon" href="../media/yq-ai-180.png" sizes="180x180">
   <link rel="preload" href="../media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../style.css?v=portfolio1">
   <script src="../theme.js"></script>
+  <script defer src="../showcase.js"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">跳到正文</a>
@@ -61,39 +62,178 @@
       </div>
     </div>
     <section id="projects">
-      <div class="heading"><h2>精选项目</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">全部仓库 <svg><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>精选项目</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">全部仓库 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       <div class="projects">
-        <a class="project" href="https://github.com/YichengQiao/AirPilot">
-          <div class="art"><img src="../media/airpilot.webp" width="1500" height="670" alt=""></div>
-          <h3>AirPilot <svg><use href="#arrow"/></svg></h3>
-          <p>选中一个 Windows 窗口，用中文或英文说出想做的事。AirPilot 会先高亮要操作的控件，等你确认后再执行。</p>
-        </a>
-        <a class="project" href="https://github.com/YichengQiao/agentic-data-factory">
-          <div class="art"><img src="../media/factory.webp" width="1500" height="670" alt=""></div>
-          <h3>Agentic Data Factory <svg><use href="#arrow"/></svg></h3>
-          <p>在训练前后回放同一组工具调用，看看 Agent 卡在哪一步，又能不能自己纠错。</p>
-        </a>
+        <article class="project">
+          <a class="stage demo" href="../media/airpilot-zh.mp4" aria-label="播放 16 秒的 AirPilot 演示">
+            <img src="../media/airpilot-zh.webp" width="1140" height="746" alt="AirPilot 在 Windows 练习便笺里高亮标题输入框">
+            <span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 15 9 5 15Z"/></svg>播放演示 <small>0:16</small></span>
+          </a>
+          <h3><a href="https://github.com/YichengQiao/AirPilot">AirPilot <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>用中文或英文告诉 AirPilot 你想改标题、填内容还是保存便笺。它会先在 Windows 窗口中标出目标，等你确认再动手。</p>
+        </article>
+        <article class="project">
+          <div class="stage results">
+            <div class="panel-head"><strong>Qwen3.6-27B · <span>E2</span></strong>
+              <a href="https://github.com/YichengQiao/agentic-data-factory/blob/main/docs/EXPERIMENTS.md">实验报告 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            </div>
+            <div class="chart" aria-live="polite" aria-atomic="true">
+              <strong>完成任务数</strong>
+              <div><span>原始模型</span><i style="--score:11.67%"></i><b>7/60</b></div>
+              <div><span>SFT</span><i style="--score:75%"></i><b>45/60</b></div>
+              <div><span>SFT + RL</span><i style="--score:76.67%"></i><b>46/60</b></div>
+            </div>
+            <div class="trials" role="group" aria-label="评测集">
+              <button type="button" data-scores="7,45,46,60" data-run="E2" aria-pressed="true">企业模拟</button>
+              <button type="button" data-scores="3,62,63,80" data-run="E4" aria-pressed="false" hidden>办公模拟</button>
+              <button type="button" data-scores="28,32,29,40" data-run="E3" aria-pressed="false" hidden>τ² 子集</button>
+            </div>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/agentic-data-factory">Agentic Data Factory <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>我用工具调用回放来评估 Agent 的训练效果。在监督微调的基础上加入强化学习，模型在企业模拟题里多做对 1 道，在 τ² 多轮子集上却少做对 3 道。</p>
+        </article>
+        <article class="project">
+          <div class="stage skill">
+            <div class="terminal">
+              <div class="panel-head"><strong><span aria-hidden="true">›_</span> Codex</strong>
+                <button type="button" class="copy" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5v-1a1 1 0 0 0 -1 -1H4a1 1 0 0 0 -1 1v10a1 1 0 0 0 1 1h1"/></svg><span aria-live="polite">复制示例</span></button>
+              </div>
+              <code><b>$tradingagents</b> 复盘微软最新一期财报。把已披露的数据和预测分开列出，并注明原始公告出处。</code>
+            </div>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/tradingagents-skill">TradingAgents for Codex <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>我把 TradingAgents 的研究方法接入了 Codex。装好这个 Skill，就能在对话里追溯财报数据、拆解增长来源，或对比多空两种判断的依据。</p>
+        </article>
+        <article class="project">
+          <div class="stage puzzle">
+            <div class="panel-head"><strong>消除所有正方形</strong>
+              <button type="button" class="reset" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>重置</button>
+            </div>
+            <div class="puzzle-main">
+              <svg class="cube" viewBox="0 0 242 206" role="group" aria-label="立方体的 12 条边，点击任意一条即可移除或恢复。">
+                <g data-edge="46" aria-label="第 1 条边"><path d="M97 19 97 137"/></g>
+                <g data-edge="67" aria-label="第 2 条边"><path d="M97 137 215 137"/></g>
+                <g data-edge="26" aria-label="第 3 条边"><path d="M26 186 97 137"/></g>
+                <g data-edge="04" aria-label="第 4 条边"><path d="M26 68 97 19"/></g>
+                <g data-edge="45" aria-label="第 5 条边"><path d="M97 19 215 19"/></g>
+                <g data-edge="57" aria-label="第 6 条边"><path d="M215 19 215 137"/></g>
+                <g data-edge="15" aria-label="第 7 条边"><path d="M144 68 215 19"/></g>
+                <g data-edge="37" aria-label="第 8 条边"><path d="M144 186 215 137"/></g>
+                <g data-edge="01" aria-label="第 9 条边"><path d="M26 68 144 68"/></g>
+                <g data-edge="02" aria-label="第 10 条边"><path d="M26 68 26 186"/></g>
+                <g data-edge="13" aria-label="第 11 条边"><path d="M144 68 144 186"/></g>
+                <g data-edge="23" aria-label="第 12 条边"><path d="M26 186 144 186"/></g>
+                <g class="vertices"><circle cx="26" cy="68" r="5.5"/><circle cx="144" cy="68" r="5.5"/><circle cx="26" cy="186" r="5.5"/><circle cx="144" cy="186" r="5.5"/><circle cx="97" cy="19" r="5.5"/><circle cx="215" cy="19" r="5.5"/><circle cx="97" cy="137" r="5.5"/><circle cx="215" cy="137" r="5.5"/></g>
+              </svg>
+              <div class="counts" aria-live="polite" aria-atomic="true">
+                <div><b>12</b>剩余边数</div>
+                <div><b>6</b>完整方形</div>
+              </div>
+            </div>
+            <p class="hint">能留下 9 条边，同时消除所有正方形吗？</p>
+          </div>
+          <h3><a href="https://github.com/YichengQiao/hypercube-c4-density">无四边形超立方体 <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>去掉一些边，让超立方体里没有四边形，最多能留几条边？上图是三维示例。在八维里，我用 Lean 验证了已有的 682 条边的构造，能否留下 683 条边仍是开放问题。</p>
+        </article>
       </div>
+      <dialog aria-labelledby="demo-title">
+        <div class="panel-head"><strong id="demo-title">AirPilot · Windows 操作演示</strong>
+          <form method="dialog"><button aria-label="关闭演示" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form>
+        </div>
+        <video controls playsinline preload="none" poster="../media/airpilot-zh.webp" aria-describedby="demo-summary"></video>
+        <p id="demo-summary">AirPilot 预览标题修改，等待确认后写入便笺，再指向保存按钮。演示来自桌面测试的八张截图，每步两秒。</p>
+      </dialog>
     </section>
     <section id="open-source">
-      <div class="heading"><h2>开源贡献</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged&amp;type=pullrequests">已合并的 PR <svg><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>开源贡献</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">查看合并记录 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <p class="snapshot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="14" r="3"/><path d="M6 8v8m0-8q0 6 9 6"/></svg>我提交的 <b>13 个 PR</b> 已被 5 个外部仓库合并 <time datetime="2026-12">截至 2026 年 12 月</time></p>
       <div class="contributions">
-        <article><h3>DeskDive</h3><p>两个窗口可能同名。我改了重试逻辑，只有在标题能唯一确定目标窗口时，才允许按标题切换。</p>
-          <a href="https://github.com/lymvista/DeskDive/pull/204">窗口选择 #204 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <h3><a href="https://github.com/mobile-next/mobile-mcp"><span>mobile-next /</span> mobile-mcp</a></h3>
+          <p>Android 退回到 UiAutomator 时，屏幕结构会以 XML 返回。我修复了解析逻辑，让这类设备也能读取界面元素。</p>
+          <div class="pr-links">
+            <a href="https://github.com/mobile-next/mobile-mcp/pull/623" title="解析 Android 界面 XML" aria-label="mobile-mcp #623 · 解析 Android 界面 XML">#623</a>
+          </div>
         </article>
-        <article><h3>SoduWork</h3><p>修复了磁盘不支持硬链接时图片保存失败的问题，也修复了跨文件系统导出 ZIP 时的错误。</p>
-          <a href="https://github.com/mdiri-ai/SoduWork/pull/1589">图片保存 #1589 <svg><use href="#arrow"/></svg></a>
-          <a href="https://github.com/mdiri-ai/SoduWork/pull/1574">ZIP 导出 #1574 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <h3><a href="https://github.com/Bndrwe/bob"><span>Bndrwe /</span> bob</a></h3>
+          <p>我改了 CAD 引擎的倒角算法。对旋转体先在二维轮廓上做圆角，再旋转生成模型，省去逐段切削的开销。</p>
+          <div class="pr-links">
+            <a href="https://github.com/Bndrwe/bob/pull/82" title="优化旋转体圆角" aria-label="bob #82 · 优化旋转体圆角">#82</a>
+            <a href="https://github.com/Bndrwe/bob/pull/105" title="按零件尺寸调整容差" aria-label="bob #105 · 按零件尺寸调整容差">#105</a>
+            <a href="https://github.com/Bndrwe/bob/pull/80" title="拆分失败的倒角批次" aria-label="bob #80 · 拆分失败的倒角批次">#80</a>
+            <a href="https://github.com/Bndrwe/bob/pull/78" title="限制薄壁轮廓的内缩量" aria-label="bob #78 · 限制薄壁轮廓的内缩量">#78</a>
+            <a href="https://github.com/Bndrwe/bob/pull/68" title="保留 PNG 预览的边缘" aria-label="bob #68 · 保留 PNG 预览的边缘">#68</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/nexu-io/opentv"><span>nexu-io /</span> opentv</a></h3>
+          <p>Windows 上的备份路径过长时，安装程序无法设置文件权限。我修复了这个导致 MCP 配置中断的问题。</p>
+          <div class="pr-links">
+            <a href="https://github.com/nexu-io/opentv/pull/696" title="支持 Windows 长路径快照" aria-label="opentv #696 · 支持 Windows 长路径快照">#696</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/lymvista/DeskDive"><span>lymvista /</span> DeskDive</a></h3>
+          <p>按 ID 切换窗口失败时，Agent 会先确认标题能唯一定位目标，再重试，避免误操作同名窗口。</p>
+          <div class="pr-links">
+            <a href="https://github.com/lymvista/DeskDive/pull/204" title="避免选错同名窗口" aria-label="DeskDive #204 · 避免选错同名窗口">#204</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/205" title="保留 HUD 设置" aria-label="DeskDive #205 · 保留 HUD 设置">#205</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/206" title="修正 Windows 安装命令" aria-label="DeskDive #206 · 修正 Windows 安装命令">#206</a>
+            <a href="https://github.com/lymvista/DeskDive/pull/207" title="重置 Gemini 测试超时" aria-label="DeskDive #207 · 重置 Gemini 测试超时">#207</a>
+          </div>
+        </article>
+        <article>
+          <h3><a href="https://github.com/mdiri-ai/SoduWork"><span>mdiri-ai /</span> SoduWork</a></h3>
+          <p>我修复了磁盘不支持硬链接时图片无法保存的问题，也让 ZIP 文件可以跨文件系统导出。</p>
+          <div class="pr-links">
+            <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" title="无硬链接时保存图片" aria-label="SoduWork #1589 · 无硬链接时保存图片">#1589</a>
+            <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" title="处理忙碌状态与 ZIP 导出" aria-label="SoduWork #1574 · 处理忙碌状态与 ZIP 导出">#1574</a>
+          </div>
         </article>
       </div>
     </section>
     <section id="research">
-      <div class="heading" id="research-interest"><h2>早期研究</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">谷歌学术 <svg><use href="#arrow"/></svg></a></div>
-      <p id="publications">之前我做过辅助驾驶方向的多模态模型训练。我们把车内外视频和驾驶员的姿态数据结合起来，让同一个模型既能识别驾驶员的行为，也能判断车外的交通状况。</p>
+      <div class="heading" id="research-interest"><h2>精选论文</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=zh-CN">谷歌学术 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <p id="publications">之前我为辅助驾驶训练多模态模型，研究怎样让模型同时理解车内的驾驶员和车外的路况。</p>
       <div class="papers">
-        <a href="https://arxiv.org/abs/2504.02264">MMTL-UniAD · CVPR 2025 <svg><use href="#arrow"/></svg></a>
-        <a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net · IEEE T-ITS 2025 <svg><use href="#arrow"/></svg></a>
+        <article>
+          <div><span class="venue">CVPR · 2025</span><h3><a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">MMTL-UniAD <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>我们用一个模型同时识别驾驶员行为、情绪、车辆动作和交通状况。双分支设计把各任务共用的特征和各自需要的特征分开学习。</p>
+            <div class="resources">
+              <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">论文原文</a>
+              <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">代码</a>
+              <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">模型结构图</a>
+              <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 次引用">被引 34 次</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div><span class="venue">IEEE TCSS · 2024</span><h3><a href="https://doi.org/10.1109/TCSS.2024.3411486">FMDNet <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>我们把道路图像与车速、加速度、车身姿态结合起来，识别不同驾驶行为。在 UAH-DriveSet 数据集上，模型的 F1 分数达到 99.0%。</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/TCSS.2024.3411486">论文原文</a>
+              <a href="https://github.com/Wenzhuo-Liu/FMDNet">代码</a>
+              <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">模型结构图</a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 38 次引用">被引 38 次</a>
+            </div>
+          </div>
+        </article>
+        <article>
+          <div><span class="venue">IEEE T-ITS · 2025</span><h3><a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3></div>
+          <div>
+            <p>我们训练 UMD-Net，让它根据场景动态调整不同输入的权重。在 AIDE 数据集的交通场景识别任务上，准确率达到 95.31%。</p>
+            <div class="resources">
+              <a href="https://doi.org/10.1109/TITS.2025.3556852">论文原文</a>
+              <a href="https://github.com/YichengQiao/UDM-Net">代码</a>
+              <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 次引用">被引 13 次</a>
+            </div>
+          </div>
+        </article>
       </div>
+      <p class="source-note">引用数据来自 OpenAlex，统计于 2026 年 12 月。</p>
     </section>
   </main>
   <footer class="wrap">
