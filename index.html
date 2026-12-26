@@ -17,13 +17,15 @@
   <link rel="apple-touch-icon" href="media/yq-ai-180.png" sizes="180x180">
   <link rel="preload" href="media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=oss2">
+  <link rel="stylesheet" href="style.css?v=work3">
   <script src="theme.js"></script>
-  <script defer src="showcase.js?v=oss2"></script>
+  <script defer src="showcase.js?v=work3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">Skip to content</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M12 2v20m-7-9 2-2 2 2m6-1 2-2 2 2"/></symbol>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.3 3 6.3 6.9 1-5 4.9 1.2 6.9-6.1-3.3-6.1 3.3 1.2-6.9-5-4.9 6.9-1Z"/></symbol>
     <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M20 4l-7 7M4 20l7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
@@ -50,7 +52,7 @@
       <div class="bio">
         <p class="eyebrow"><img src="media/yq-ai.svg" width="28" height="28" alt="">AI agents · AI startups · AI OPC</p>
         <h1>Yicheng <em>Qiao</em><span>.</span></h1>
-        <p class="lead">I build AI agents and explore how to run a one-person AI startup. I contribute to <a href="#open-source">open-source tools</a> that let agents operate phones and desktops, work in teams and create 3D scenes.</p>
+        <p class="lead">I build AI agents and explore how to run a one-person startup. My recent open-source work includes <a href="#repo-orca">Orca</a> and <a href="#repo-mobile-mcp">Mobile MCP</a>.</p>
         <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>Michigan State University (MSU) · CS (AI) PhD — quit</span></p>
         <nav class="social" aria-label="Contact and profiles">
           <a href="https://github.com/YichengQiao"><img src="media/github.svg" alt="">GitHub</a>
@@ -64,145 +66,146 @@
       </div>
     </div>
     <section id="open-source">
-      <div class="heading"><h2>Open source</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">All merged PRs <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>Open source</h2><a class="more" data-filter="" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">Browse all PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
       <div class="snapshot">
-        <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="14" r="3"/><path d="M6 8v8m0-8q0 6 9 6"/></svg>I’ve contributed <b>31 merged PRs</b> across these 5 projects.</span>
-        <time datetime="2026-12-22">GitHub stats · Dec 22, 2026</time>
+        <span><b>56 merged PRs</b> across 7 projects</span>
+        <time datetime="2026-12-26">GitHub · Dec 26, 2026</time>
       </div>
       <div class="contributions">
-        <article class="repo mobile-mcp">
+        <article class="repo orca" id="repo-orca">
+          <a class="preview" href="media/orca.webp" data-title="Orca" data-source="https://github.com/stablyai/orca" data-label="Project on GitHub" aria-label="Enlarge Orca preview">
+            <img src="media/orca.webp" alt="Orca desktop and mobile clients showing an agent chat and a code change." width="1440" height="993">
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <div class="feature-text">
+          <div class="repo-title">
+            <h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · 214,092 GitHub stars" title="stablyai/orca · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>214,092</a>
+          </div>
+          <p>Run coding agents side by side on your desktop and check their work from your phone.</p>
+          <h4>My fixes · Before and after</h4>
+          <div class="fixes">
+            <a href="https://github.com/stablyai/orca/pull/79196" data-example="desk">
+              <svg aria-hidden="true"><use href="#compare"/></svg><span>Keep a streamed reply in one message</span><small>#79196</small><svg aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+            <a href="https://github.com/stablyai/orca/pull/78920" data-example="phone">
+              <svg aria-hidden="true"><use href="#compare"/></svg><span>Zoom into images inside tables</span><small>#78920</small><svg aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+          </div>
+          <div class="repo-links">
+            <a href="https://github.com/stablyai/orca#readme" aria-label="Orca · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
+            <a href="https://orca.dev">Website</a>
+            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="orca">6 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+          </div>
+        </article>
+        <article class="repo mobile-mcp" id="repo-mobile-mcp">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,517 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,517</a>
+            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,595 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,595</a>
           </div>
           <a class="preview" href="media/mobile-mcp.webp" data-title="Mobile MCP" data-source="https://github.com/mobile-next/mobile-mcp" data-label="Project on GitHub" aria-label="Enlarge figure · Mobile MCP">
-            <img src="media/mobile-mcp.webp" alt="An iOS simulator mirrored beside a coding agent in Mobile MCP." width="1600" height="938">
+            <img src="media/mobile-mcp.webp" alt="An iOS simulator mirrored beside a coding agent in Mobile MCP." width="1600" height="938" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>AI agents can inspect a screen, tap controls and test apps on iOS and Android devices or simulators.</p>
-          <p class="work">I fixed a parser that expected JSON when Android returned XML, so agents can read the screen even when they fall back to UiAutomator.</p>
+          <p>Lets AI agents see and control apps on iOS and Android devices and simulators.</p>
+          <p class="work">I fixed a parsing error that left agents unable to read the screen when Android returned XML.</p>
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobile-mcp#readme" aria-label="Mobile MCP · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://mobilenext.ai/">Website</a>
-            <div class="pr-links" aria-label="1 merged PR">
-                <a href="https://github.com/mobile-next/mobile-mcp/pull/623" title="Read Android screen data from XML" aria-label="Mobile MCP #623 · Read Android screen data from XML"><b>#623</b></a>
-            </div>
+            <a href="https://mobilenext.ai">Website</a>
+            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pull/623">PR #623 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
-        <article class="repo soduwork">
+        <article class="repo soduwork" id="repo-soduwork">
           <div class="repo-title">
             <h3><a href="https://github.com/mdiri-ai/SoduWork" title="mdiri-ai/SoduWork">SoduWork <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mdiri-ai/SoduWork/stargazers" aria-label="SoduWork · 10,437 GitHub stars" title="mdiri-ai/SoduWork · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>10,437</a>
+            <a class="stars" href="https://github.com/mdiri-ai/SoduWork/stargazers" aria-label="SoduWork · 10,359 GitHub stars" title="mdiri-ai/SoduWork · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>10,359</a>
           </div>
           <a class="preview" href="media/soduwork.webp" data-title="SoduWork" data-source="https://github.com/mdiri-ai/SoduWork" data-label="Project on GitHub" aria-label="Enlarge figure · SoduWork">
-            <img src="media/soduwork.webp" alt="Multiple agents working on a shared request in the SoduWork demo." width="1200" height="675">
+            <img src="media/soduwork.webp" alt="Multiple agents working on a shared request in the SoduWork demo." width="1200" height="675" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>A self-hosted workspace where teams assign work to multiple AI agents and review the results together.</p>
-          <p class="work">I fixed image saves on drives that reject hard links and made it possible to export ZIP files across filesystems.</p>
+          <p>A self-hosted workspace for teams to assign tasks to AI agents and review their work.</p>
+          <p class="work">I fixed image saves on drives without hard links and ZIP exports across filesystems.</p>
           <div class="repo-links">
             <a href="https://github.com/mdiri-ai/SoduWork#readme" aria-label="SoduWork · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://www.soduwork.ai/">Website</a>
-            <div class="pr-links" aria-label="2 merged PRs">
-                <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" title="Save images without hard links" aria-label="SoduWork #1589 · Save images without hard links"><b>#1589</b></a>
-                <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" title="Handle busy runners and ZIP exports" aria-label="SoduWork #1574 · Handle busy runners and ZIP exports"><b>#1574</b></a>
-            </div>
+            <a href="https://www.soduwork.ai">Website</a>
+            <a class="merged" href="https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="soduwork">2 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo deskdive">
+        <article class="repo deskdive" id="repo-deskdive">
           <div class="repo-title">
             <h3><a href="https://github.com/lymvista/DeskDive" title="lymvista/DeskDive">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 5,112 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>5,112</a>
+            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 6,417 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>6,417</a>
           </div>
           <a class="preview" href="media/deskdive.webp" data-title="DeskDive" data-source="https://github.com/lymvista/DeskDive" data-label="Project on GitHub" aria-label="Enlarge figure · DeskDive">
             <img src="media/deskdive.webp" alt="DeskDive operating a drawing app through the desktop." width="1280" height="720" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>A Rust desktop controller that lets agents operate Windows, macOS and Linux apps.</p>
-          <p class="work">I made window switching check for duplicate titles so a retry won’t send input to the wrong app.</p>
+          <p>A Rust tool that lets AI agents control desktop apps on Windows, macOS and Linux.</p>
+          <p class="work">I added a check so a failed window switch won’t send input to another app with the same title.</p>
           <div class="repo-links">
             <a href="https://github.com/lymvista/DeskDive#readme" aria-label="DeskDive · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://lymvista.github.io/DeskDive/">Website</a>
-            <details>
-              <summary>4 merged PRs</summary>
-              <div class="pr-links">
-                <a href="https://github.com/lymvista/DeskDive/pull/204" title="Check for duplicate window titles" aria-label="DeskDive #204 · Check for duplicate window titles"><b>#204</b><span>Check for duplicate window titles</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/205" title="Keep HUD settings in MCP commands" aria-label="DeskDive #205 · Keep HUD settings in MCP commands"><b>#205</b><span>Keep HUD settings in MCP commands</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/206" title="Correct Windows setup instructions" aria-label="DeskDive #206 · Correct Windows setup instructions"><b>#206</b><span>Correct Windows setup instructions</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/207" title="Reset the Gemini test deadline" aria-label="DeskDive #207 · Reset the Gemini test deadline"><b>#207</b><span>Reset the Gemini test deadline</span></a>
-              </div>
-            </details>
+            <a href="https://deskdive.dev/">Website</a>
+            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="deskdive">4 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo bob">
+        <article class="repo bob" id="repo-bob">
           <div class="repo-title">
             <h3><a href="https://github.com/Bndrwe/bob" title="Bndrwe/bob">Bob <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 2,933 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,933</a>
+            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 4,175 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>4,175</a>
           </div>
           <a class="preview" href="media/bob.webp" data-title="Bob" data-source="https://github.com/Bndrwe/bob" data-label="Project on GitHub" aria-label="Enlarge figure · Bob">
             <img src="media/bob.webp" alt="A sphere and a metal cube rendered by Bob for its rendering comparison." width="640" height="480" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>A 3D engine for agents to script models, animations and renders.</p>
-          <p class="work">I added face insets and Surface Nets remeshing, and sped up rounding on turned parts.</p>
+          <p>An engine for AI agents to model, animate and render 3D scenes with scripts.</p>
+          <p class="work">I added face insets and mesh reconstruction, and sped up rounding on turned parts.</p>
           <div class="repo-links">
             <a href="https://github.com/Bndrwe/bob#readme" aria-label="Bob · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <details>
-              <summary>13 merged PRs</summary>
-              <div class="pr-links">
-                <a href="https://github.com/Bndrwe/bob/pull/101" title="Add face insets and recesses" aria-label="Bob #101 · Add face insets and recesses"><b>#101</b><span>Add face insets and recesses</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/102" title="Add Surface Nets remeshing" aria-label="Bob #102 · Add Surface Nets remeshing"><b>#102</b><span>Add Surface Nets remeshing</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/82" title="Round lathe profiles before revolving" aria-label="Bob #82 · Round lathe profiles before revolving"><b>#82</b><span>Round lathe profiles before revolving</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/108" title="Preserve sharp rims in STL exports" aria-label="Bob #108 · Preserve sharp rims in STL exports"><b>#108</b><span>Preserve sharp rims in STL exports</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/107" title="Correct radiance at refractive interfaces" aria-label="Bob #107 · Correct radiance at refractive interfaces"><b>#107</b><span>Correct radiance at refractive interfaces</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/105" title="Scale bevel tolerances with part size" aria-label="Bob #105 · Scale bevel tolerances with part size"><b>#105</b><span>Scale bevel tolerances with part size</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/103" title="Restore group pivots in OptiX" aria-label="Bob #103 · Restore group pivots in OptiX"><b>#103</b><span>Restore group pivots in OptiX</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/100" title="Match diagonals on warped terrain" aria-label="Bob #100 · Match diagonals on warped terrain"><b>#100</b><span>Match diagonals on warped terrain</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/99" title="Fix the native Windows build" aria-label="Bob #99 · Fix the native Windows build"><b>#99</b><span>Fix the native Windows build</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/98" title="Test mixed GLB index widths" aria-label="Bob #98 · Test mixed GLB index widths"><b>#98</b><span>Test mixed GLB index widths</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/80" title="Split failed bevel batches" aria-label="Bob #80 · Split failed bevel batches"><b>#80</b><span>Split failed bevel batches</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/78" title="Limit insets on thin outlines" aria-label="Bob #78 · Limit insets on thin outlines"><b>#78</b><span>Limit insets on thin outlines</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/68" title="Retain the edges of PNG previews" aria-label="Bob #68 · Retain the edges of PNG previews"><b>#68</b><span>Retain the edges of PNG previews</span></a>
-              </div>
-            </details>
+            <a href="https://github.com/bndrwe/bob/releases/latest">Releases</a>
+            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="bob">15 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo opentv">
+        <article class="repo opentv" id="repo-opentv">
           <div class="repo-title">
             <h3><a href="https://github.com/nexu-io/opentv" title="nexu-io/opentv">OpenTV <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,116 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,116</a>
+            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,591 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,591</a>
           </div>
           <a class="preview" href="media/opentv.webp" data-title="OpenTV" data-source="https://github.com/nexu-io/opentv" data-label="Project on GitHub" aria-label="Enlarge figure · OpenTV">
             <img src="media/opentv.webp" alt="The subway platform I built for a two-camera reveal in OpenTV, merged in PR #689." width="768" height="768" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>An AI video studio for staging scenes, directing camera moves and editing short dramas.</p>
-          <p class="work">I built this subway set for a two-camera reveal and fixed exports that picked the source clip over the final edit.</p>
+          <p>An AI video studio for staging scenes, directing camera moves and cutting short dramas.</p>
+          <p class="work">I built the subway set above for a two-camera reveal and added custom ComfyUI image workflows.</p>
           <div class="repo-links">
             <a href="https://github.com/nexu-io/opentv#readme" aria-label="OpenTV · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <details>
-              <summary>11 merged PRs</summary>
-              <div class="pr-links">
-                <a href="https://github.com/nexu-io/opentv/pull/689" title="Build a subway platform for two cameras" aria-label="OpenTV #689 · Build a subway platform for two cameras"><b>#689</b><span>Build a subway platform for two cameras</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/768" title="Prefer finished ComfyUI exports" aria-label="OpenTV #768 · Prefer finished ComfyUI exports"><b>#768</b><span>Prefer finished ComfyUI exports</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/772" title="Validate Local H3 responses" aria-label="OpenTV #772 · Validate Local H3 responses"><b>#772</b><span>Validate Local H3 responses</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/765" title="Restore H3 settings on reconnect" aria-label="OpenTV #765 · Restore H3 settings on reconnect"><b>#765</b><span>Restore H3 settings on reconnect</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/696" title="Support long Windows snapshot paths" aria-label="OpenTV #696 · Support long Windows snapshot paths"><b>#696</b><span>Support long Windows snapshot paths</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/694" title="Isolate Windows test directories" aria-label="OpenTV #694 · Isolate Windows test directories"><b>#694</b><span>Isolate Windows test directories</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/692" title="Show draft notices after the editor loads" aria-label="OpenTV #692 · Show draft notices after the editor loads"><b>#692</b><span>Show draft notices after the editor loads</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/691" title="Run pricing tests in the CI browser" aria-label="OpenTV #691 · Run pricing tests in the CI browser"><b>#691</b><span>Run pricing tests in the CI browser</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/690" title="Find local H3 by name or port" aria-label="OpenTV #690 · Find local H3 by name or port"><b>#690</b><span>Find local H3 by name or port</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/684" title="Stop polling on authorization errors" aria-label="OpenTV #684 · Stop polling on authorization errors"><b>#684</b><span>Stop polling on authorization errors</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/683" title="Add reaction timing for romance scenes" aria-label="OpenTV #683 · Add reaction timing for romance scenes"><b>#683</b><span>Add reaction timing for romance scenes</span></a>
-              </div>
-            </details>
+            <a href="https://open-design.ai/studio/short-drama">Website</a>
+            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="opentv">27 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+        </article>
+        <article class="repo mobilecli" id="repo-mobilecli">
+          <div class="repo-title">
+            <h3><a href="https://github.com/mobile-next/mobilecli" title="mobile-next/mobilecli">mobilecli <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 354 GitHub stars" title="mobile-next/mobilecli · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>354</a>
+          </div>
+          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" aria-label="Example commands from the mobilecli README">
+            <span><i></i><i></i><i></i> mobilecli</span>
+            <code><b>$</b> mobilecli devices<br><b>$</b> mobilecli snapshot<br><b>$</b> mobilecli screenshot</code>
+          </a>
+          <p>A command-line tool to manage devices and test apps on iOS and Android.</p>
+          <p class="work">I fixed a Windows issue where the tool waited ten seconds for a process that had already stopped.</p>
+          <div class="repo-links">
+            <a href="https://github.com/mobile-next/mobilecli#readme" aria-label="mobilecli · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
+            <a href="https://mobilenext.ai">Website</a>
+            <a class="merged" href="https://github.com/mobile-next/mobilecli/pull/680">PR #680 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
       </div>
     </section>
     <section id="research">
       <div class="heading" id="research-interest"><h2>Selected papers</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-      <p id="publications">My earlier research focused on training multimodal models to understand what happens inside a car and on the road around it.</p>
+      <p id="publications">I trained multimodal models that combine video and sensor data to understand drivers and the road ahead.</p>
       <div class="papers">
         <article>
           <a class="preview" href="media/mmtl-uniad.webp" data-title="MMTL-UniAD" data-source="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg" data-label="Original figure" aria-label="Enlarge figure · MMTL-UniAD">
@@ -217,6 +220,7 @@
               <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">Paper</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">Code</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">Architecture</a>
+              <a href="media/mmtl-uniad.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
               <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 citations">Cited by 34</a>
             </div>
           </div>
@@ -229,12 +233,13 @@
           <div>
             <span class="venue">IEEE TCSS · 2024</span>
             <h3><a href="https://doi.org/10.1109/TCSS.2024.3411486">FMDNet <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <p>We combined road images with speed, acceleration and vehicle orientation to classify driving behavior. FMDNet achieved a 99.0% F1 score on UAH-DriveSet.</p>
+            <p>We combined road images with speed, acceleration and vehicle orientation to classify driving behavior. FMDNet achieved a <strong>99.0% F1 score</strong> on UAH-DriveSet.</p>
             <div class="resources">
               <a href="https://doi.org/10.1109/TCSS.2024.3411486">Paper</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet">Code</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">Architecture</a>
-              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 38 citations">Cited by 38</a>
+              <a href="media/fmdnet.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 39 citations">Cited by 39</a>
             </div>
           </div>
         </article>
@@ -246,17 +251,18 @@
           <div>
             <span class="venue">IEEE T-ITS · 2025</span>
             <h3><a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <p>We trained UMD-Net to adjust the weight of each input as the scene changes. It reached 95.31% accuracy on the traffic context task in AIDE.</p>
+            <p>We trained UMD-Net to adjust the weight of each input as the scene changes. It reached <strong>95.31% accuracy</strong> on the traffic context task in AIDE.</p>
             <div class="resources">
               <a href="https://doi.org/10.1109/TITS.2025.3556852">Paper</a>
               <a href="https://github.com/YichengQiao/UDM-Net">Code</a>
               <a href="https://github.com/YichengQiao/UDM-Net/blob/main/Main.py">Model implementation</a>
+              <a href="media/umd-net.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
               <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 citations">Cited by 13</a>
             </div>
           </div>
         </article>
       </div>
-      <p class="source-note">Citation counts from OpenAlex, December 2026.</p>
+      <p class="source-note">Citation counts from OpenAlex, December 26, 2026.</p>
     </section>
     <section id="projects">
       <div class="heading"><h2>Personal projects</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
@@ -341,6 +347,103 @@
         <p id="demo-summary">AirPilot previews a title change, waits for approval, updates the note and points to Save. Eight screenshots from a desktop test, two seconds per step.</p>
       </dialog>
     </section>
+    <dialog class="sheet" id="changes" aria-labelledby="changes-title">
+      <div class="panel-head"><strong id="changes-title">Merged contributions</strong><form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="filters">
+        <select aria-label="Repository">
+          <option value="">All projects</option>
+          <option value="orca">Orca (6)</option>
+          <option value="mobile-mcp">Mobile MCP (1)</option>
+          <option value="soduwork">SoduWork (2)</option>
+          <option value="deskdive">DeskDive (4)</option>
+          <option value="bob">Bob (15)</option>
+          <option value="opentv">OpenTV (27)</option>
+          <option value="mobilecli">mobilecli (1)</option>
+        </select>
+        <input type="search" aria-label="Search pull requests" placeholder="Search by keyword or PR number">
+      </div>
+      <div class="list-meta"><output aria-live="polite"></output><a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <div class="pr-links">
+        <a href="https://github.com/stablyai/orca/pull/79016" data-slug="orca"><b>Orca <span>#79016</span></b><span>Stop closed chats from keeping a sleeping workspace active</span><time datetime="2026-12-26">2026-12-26</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79077" data-slug="orca"><b>Orca <span>#79077</span></b><span>Show the command being run in multiline script labels</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79196" data-slug="orca"><b>Orca <span>#79196</span></b><span>Keep a streamed Grok reply in one message</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/mobile-next/mobilecli/pull/680" data-slug="mobilecli"><b>mobilecli <span>#680</span></b><span>Detect daemon exit on Windows even with open handles</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/stablyai/orca/pull/78920" data-slug="orca"><b>Orca <span>#78920</span></b><span>Display and zoom images in Markdown tables on mobile</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/182" data-slug="bob"><b>Bob <span>#182</span></b><span>Keep PNG frames and still images with overlapping names</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/863" data-slug="opentv"><b>OpenTV <span>#863</span></b><span>Cancel a queued ComfyUI request after a polling timeout</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/854" data-slug="opentv"><b>OpenTV <span>#854</span></b><span>Allow retries after loading a missing SGLang or Tela model</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/861" data-slug="opentv"><b>OpenTV <span>#861</span></b><span>Cancel pending Tela jobs when video generation stops</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/858" data-slug="opentv"><b>OpenTV <span>#858</span></b><span>Keep H3 first and last frames separate from reference images</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/856" data-slug="opentv"><b>OpenTV <span>#856</span></b><span>Pass negative prompts to custom ComfyUI video workflows</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/855" data-slug="opentv"><b>OpenTV <span>#855</span></b><span>Prevent HTML and JSON responses from overwriting videos</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/767" data-slug="opentv"><b>OpenTV <span>#767</span></b><span>Connect ComfyUI generators to native SaveVideo inputs</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/686" data-slug="opentv"><b>OpenTV <span>#686</span></b><span>Support custom ComfyUI image workflows</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/821" data-slug="opentv"><b>OpenTV <span>#821</span></b><span>Identify the ComfyUI node that failed</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/823" data-slug="opentv"><b>OpenTV <span>#823</span></b><span>Flag excess reference images before starting a shot</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79299" data-slug="orca"><b>Orca <span>#79299</span></b><span>Let older Bash versions exit after acquiring the launch lock</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79275" data-slug="orca"><b>Orca <span>#79275</span></b><span>Explain when saving a bot tool can run its command</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/79" data-slug="bob"><b>Bob <span>#79</span></b><span>Preserve thin slices and close caps on distant geometry</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/770" data-slug="opentv"><b>OpenTV <span>#770</span></b><span>Cancel the ComfyUI request when local generation stops</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/766" data-slug="opentv"><b>OpenTV <span>#766</span></b><span>Check Tela and SGLang job status before saving video</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/779" data-slug="opentv"><b>OpenTV <span>#779</span></b><span>Respect cancellation before starting H3 generation</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/802" data-slug="opentv"><b>OpenTV <span>#802</span></b><span>Resolve local H3 Vulkan paths before changing directories</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/777" data-slug="opentv"><b>OpenTV <span>#777</span></b><span>Preserve H3 frames and the order of Ref2VA inputs</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/775" data-slug="opentv"><b>OpenTV <span>#775</span></b><span>Reject empty Tela and SGLang videos</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/98" data-slug="bob"><b>Bob <span>#98</span></b><span>Test mixed GLB index widths</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/101" data-slug="bob"><b>Bob <span>#101</span></b><span>Add face insets and recesses</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/103" data-slug="bob"><b>Bob <span>#103</span></b><span>Restore group pivots in OptiX</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/108" data-slug="bob"><b>Bob <span>#108</span></b><span>Preserve sharp rims in STL exports</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/107" data-slug="bob"><b>Bob <span>#107</span></b><span>Correct radiance at refractive interfaces</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/100" data-slug="bob"><b>Bob <span>#100</span></b><span>Match diagonals on warped terrain</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/99" data-slug="bob"><b>Bob <span>#99</span></b><span>Fix the native Windows build</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/102" data-slug="bob"><b>Bob <span>#102</span></b><span>Add Surface Nets remeshing</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/772" data-slug="opentv"><b>OpenTV <span>#772</span></b><span>Validate Local H3 responses</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/768" data-slug="opentv"><b>OpenTV <span>#768</span></b><span>Prefer finished ComfyUI exports</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/765" data-slug="opentv"><b>OpenTV <span>#765</span></b><span>Restore H3 settings on reconnect</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/691" data-slug="opentv"><b>OpenTV <span>#691</span></b><span>Run pricing tests in the CI browser</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/692" data-slug="opentv"><b>OpenTV <span>#692</span></b><span>Show draft notices after the editor loads</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/689" data-slug="opentv"><b>OpenTV <span>#689</span></b><span>Build a subway platform for two cameras</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/683" data-slug="opentv"><b>OpenTV <span>#683</span></b><span>Add reaction timing for romance scenes</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/690" data-slug="opentv"><b>OpenTV <span>#690</span></b><span>Find local H3 by name or port</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/694" data-slug="opentv"><b>OpenTV <span>#694</span></b><span>Isolate Windows test directories</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/684" data-slug="opentv"><b>OpenTV <span>#684</span></b><span>Stop polling on authorization errors</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/mobile-next/mobile-mcp/pull/623" data-slug="mobile-mcp"><b>Mobile MCP <span>#623</span></b><span>Read Android screen data from XML</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/105" data-slug="bob"><b>Bob <span>#105</span></b><span>Scale bevel tolerances with part size</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/696" data-slug="opentv"><b>OpenTV <span>#696</span></b><span>Support long Windows snapshot paths</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/204" data-slug="deskdive"><b>DeskDive <span>#204</span></b><span>Check for duplicate window titles</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/205" data-slug="deskdive"><b>DeskDive <span>#205</span></b><span>Keep HUD settings in MCP commands</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/206" data-slug="deskdive"><b>DeskDive <span>#206</span></b><span>Correct Windows setup instructions</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/207" data-slug="deskdive"><b>DeskDive <span>#207</span></b><span>Reset the Gemini test deadline</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/78" data-slug="bob"><b>Bob <span>#78</span></b><span>Limit insets on thin outlines</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/80" data-slug="bob"><b>Bob <span>#80</span></b><span>Split failed bevel batches</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/82" data-slug="bob"><b>Bob <span>#82</span></b><span>Round lathe profiles before revolving</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/68" data-slug="bob"><b>Bob <span>#68</span></b><span>Retain the edges of PNG previews</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" data-slug="soduwork"><b>SoduWork <span>#1589</span></b><span>Save images without hard links</span><time datetime="2026-12-03">2026-12-03</time></a>
+        <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" data-slug="soduwork"><b>SoduWork <span>#1574</span></b><span>Handle busy runners and ZIP exports</span><time datetime="2026-11-30">2026-11-30</time></a>
+        <p hidden>No matches. Try another keyword or switch to all projects.</p>
+      </div>
+    </dialog>
+    <dialog class="sheet" id="comparison" aria-labelledby="fix-title">
+      <div class="panel-head"><strong id="fix-title">Orca</strong><form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="example" id="fix-desk" hidden>
+        <h3>Keep a streamed reply in one message</h3>
+        <p>An empty event between chunks split one Grok reply into five messages. I fixed it by filtering empty placeholders before Orca assigns message IDs.</p>
+        <div class="comparison-pair">
+          <figure><figcaption>Before</figcaption><img data-src="media/orca-desk-before.png" alt="A reply broken into five messages."></figure>
+          <figure><figcaption>After</figcaption><img data-src="media/orca-desk-after.png" alt="A single complete reply."></figure>
+        </div>
+        <a href="https://github.com/stablyai/orca/pull/79196">View on GitHub · #79196 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="example" id="fix-phone" hidden>
+        <h3>Zoom into images inside tables</h3>
+        <p>A Markdown table on mobile showed the image labels alone. I reused the image viewer so reviewers can compare screenshots side by side and tap to zoom.</p>
+        <div class="comparison-pair">
+          <figure><figcaption>Before</figcaption><img data-src="media/orca-phone-before.png" alt="The table contains only links."></figure>
+          <figure><figcaption>After</figcaption><img data-src="media/orca-phone-after.png" alt="Two screenshots inside a table."></figure>
+        </div>
+        <a href="https://github.com/stablyai/orca/pull/78920">View on GitHub · #78920 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </dialog>
     <dialog id="viewer" aria-labelledby="viewer-title">
       <div class="panel-head">
         <strong id="viewer-title"></strong>

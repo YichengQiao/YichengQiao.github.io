@@ -1,6 +1,12 @@
 Image credits and license notices · Yicheng Qiao
 
-The still images below are WebP previews for this portfolio. Screenshots and renders illustrate the credited projects. The linked pull requests document individual contributions.
+The images below are previews for this portfolio. Screenshots and renders illustrate the credited projects. The linked pull requests document individual contributions.
+
+Orca by Stably · MIT. Desktop and mobile preview (WebP conversion).
+https://github.com/stablyai/orca/blob/main/docs/assets/readme-hero.jpg
+Before and after screenshots from Yicheng Qiao’s test runs in the following pull requests.
+https://github.com/stablyai/orca/pull/79196
+https://github.com/stablyai/orca/pull/78920
 
 Mobile MCP — mobile-next, Apache-2.0
 https://github.com/mobile-next/mobile-mcp/blob/main/docs/screenshots/mobile-mirror.png
@@ -454,6 +460,30 @@ Bob · license
 MIT License
 
 Copyright (c) 2026 Andrew
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Orca · license
+
+MIT License
+
+Copyright (c) 2026 Lovecast Inc.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

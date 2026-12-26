@@ -171,3 +171,68 @@ function setupViewer() {
 }
 
 setupViewer();
+
+function setupActivity() {
+  const changes = document.getElementById('changes');
+  const comparison = document.getElementById('comparison');
+  if (!changes?.showModal || !comparison?.showModal) return;
+  const projects = changes.querySelector('select');
+  const search = changes.querySelector('input');
+  const list = changes.querySelector('.pr-links');
+  const entries = [...list.querySelectorAll('a')].map(node => ({
+    node,
+    text: (node.dataset.slug + ' ' + node.textContent + ' ' + node.pathname).toLowerCase()
+  }));
+
+  function filter() {
+    const terms = search.value.toLowerCase().trim().split(/\s+/);
+    let count = 0;
+    for (const {node, text} of entries) {
+      const inProject = !projects.value || node.dataset.slug === projects.value;
+      node.hidden = !inProject || !terms.every(term => text.includes(term));
+      if (!node.hidden) count++;
+    }
+    changes.querySelector('output').textContent = chinese
+      ? '共 ' + count + ' 个 PR'
+      : count + (count === 1 ? ' pull request' : ' pull requests');
+    list.querySelector('p').hidden = count !== 0;
+    list.scrollTop = 0;
+  }
+  search.addEventListener('input', filter);
+  projects.addEventListener('change', filter);
+
+  // Links still open the original GitHub pages without JavaScript or on a modified click.
+  function enhance(selector, dialog, prepare) {
+    for (const link of document.querySelectorAll(selector)) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        prepare(link);
+        dialog.showModal();
+        dialog.scrollTop = 0;
+      });
+    }
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+  }
+  enhance('[data-filter]', changes, link => {
+    projects.value = link.dataset.filter;
+    search.value = '';
+    filter();
+  });
+  enhance('[data-example]', comparison, link => {
+    comparison.querySelector('strong').textContent = 'Orca · ' + link.querySelector('small').textContent;
+    for (const example of comparison.querySelectorAll('.example')) {
+      example.hidden = example.id !== 'fix-' + link.dataset.example;
+      if (!example.hidden) {
+        for (const image of example.querySelectorAll('img')) {
+          if (!image.src) image.src = image.dataset.src;
+        }
+      }
+    }
+  });
+}
+
+setupActivity();

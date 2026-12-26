@@ -17,13 +17,15 @@
   <link rel="apple-touch-icon" href="../media/yq-ai-180.png" sizes="180x180">
   <link rel="preload" href="../media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="../style.css?v=oss2">
+  <link rel="stylesheet" href="../style.css?v=work3">
   <script src="../theme.js"></script>
-  <script defer src="../showcase.js?v=oss2"></script>
+  <script defer src="../showcase.js?v=work3"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">跳到正文</a>
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="compare" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="M12 2v20m-7-9 2-2 2 2m6-1 2-2 2 2"/></symbol>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2.3 3 6.3 6.9 1-5 4.9 1.2 6.9-6.1-3.3-6.1 3.3 1.2-6.9-5-4.9 6.9-1Z"/></symbol>
     <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M20 4l-7 7M4 20l7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
@@ -50,7 +52,7 @@
       <div class="bio">
         <p class="eyebrow"><img src="../media/yq-ai.svg" width="28" height="28" alt="">AI Agent · AI 创业 · AI OPC</p>
         <h1>乔亦诚<span>.</span><small>Yicheng Qiao</small></h1>
-        <p class="lead">我做 AI Agent，也在探索 AI 创业和一人公司（OPC）。我参与的<a href="#open-source">开源项目</a>让 Agent 能操作手机和电脑、与团队协作，也能搭建三维场景。</p>
+        <p class="lead">我开发 AI Agent，探索一个人如何借助 AI 创业。最近在为 <a href="#repo-orca">Orca</a> 和 <a href="#repo-mobile-mcp">Mobile MCP</a> 等开源项目贡献代码。</p>
         <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>密歇根州立大学（MSU）· CS (AI) PhD — quit</span></p>
         <nav class="social" aria-label="联系方式与个人主页">
           <a href="https://github.com/YichengQiao"><img src="../media/github.svg" alt="">GitHub</a>
@@ -64,145 +66,146 @@
       </div>
     </div>
     <section id="open-source">
-      <div class="heading"><h2>开源贡献</h2><a class="more" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">全部合并记录 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <div class="heading"><h2>开源贡献</h2><a class="more" data-filter="" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">浏览全部 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
       <div class="snapshot">
-        <span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><circle cx="18" cy="14" r="3"/><path d="M6 8v8m0-8q0 6 9 6"/></svg>这 5 个项目合并了我提交的 <b>31 个 PR</b>。</span>
-        <time datetime="2026-12-22">GitHub 数据截至 2026 年 12 月 22 日</time>
+        <span><b>56 个 PR 已合并</b>  · 7 个项目</span>
+        <time datetime="2026-12-26">GitHub · 2026 年 12 月 26 日</time>
       </div>
       <div class="contributions">
-        <article class="repo mobile-mcp">
+        <article class="repo orca" id="repo-orca">
+          <a class="preview" href="../media/orca.webp" data-title="Orca" data-source="https://github.com/stablyai/orca" data-label="GitHub 项目主页" aria-label="放大 Orca 项目图">
+            <img src="../media/orca.webp" alt="Orca 桌面端和手机端展示 Agent 对话和代码改动。" width="1440" height="993">
+            <svg aria-hidden="true"><use href="#expand"/></svg>
+          </a>
+          <div class="feature-text">
+          <div class="repo-title">
+            <h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · 214,092 GitHub stars" title="stablyai/orca · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>214,092</a>
+          </div>
+          <p>在电脑上让多个编程 Agent 并行工作，出门后用手机查看进度、审阅改动。</p>
+          <h4>我的改动 · 修复前后对比</h4>
+          <div class="fixes">
+            <a href="https://github.com/stablyai/orca/pull/79196" data-example="desk">
+              <svg aria-hidden="true"><use href="#compare"/></svg><span>让一条回复不再被拆成五条消息</span><small>#79196</small><svg aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+            <a href="https://github.com/stablyai/orca/pull/78920" data-example="phone">
+              <svg aria-hidden="true"><use href="#compare"/></svg><span>在手机上查看表格里的图片</span><small>#78920</small><svg aria-hidden="true"><use href="#chevron"/></svg>
+            </a>
+          </div>
+          <div class="repo-links">
+            <a href="https://github.com/stablyai/orca#readme" aria-label="Orca · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
+            <a href="https://orca.dev">官网</a>
+            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="orca">6 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+          </div>
+        </article>
+        <article class="repo mobile-mcp" id="repo-mobile-mcp">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,517 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,517</a>
+            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,595 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,595</a>
           </div>
           <a class="preview" href="../media/mobile-mcp.webp" data-title="Mobile MCP" data-source="https://github.com/mobile-next/mobile-mcp" data-label="GitHub 项目主页" aria-label="放大查看 · Mobile MCP">
-            <img src="../media/mobile-mcp.webp" alt="Mobile MCP 将 iOS 模拟器画面和编程助手并排显示。" width="1600" height="938">
+            <img src="../media/mobile-mcp.webp" alt="Mobile MCP 将 iOS 模拟器画面和编程助手并排显示。" width="1600" height="938" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>让 AI Agent 在 iOS 和 Android 真机或模拟器上查看界面、点击控件、测试应用。</p>
-          <p class="work">我修复了 Android 返回 XML 时被当成 JSON 解析的问题。切换到 UiAutomator 后，Agent 也能读到屏幕上的控件。</p>
+          <p>让 Agent 在 iOS 和 Android 真机或模拟器上读取界面、操作应用。</p>
+          <p class="work">我修复了解析错误，让 Agent 在 Android 返回 XML 时也能读到屏幕上的控件。</p>
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobile-mcp#readme" aria-label="Mobile MCP · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://mobilenext.ai/">官网</a>
-            <div class="pr-links" aria-label="1 个 PR 已合并">
-                <a href="https://github.com/mobile-next/mobile-mcp/pull/623" title="解析 Android 界面 XML" aria-label="Mobile MCP #623 · 解析 Android 界面 XML"><b>#623</b></a>
-            </div>
+            <a href="https://mobilenext.ai">官网</a>
+            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pull/623">PR #623 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
-        <article class="repo soduwork">
+        <article class="repo soduwork" id="repo-soduwork">
           <div class="repo-title">
             <h3><a href="https://github.com/mdiri-ai/SoduWork" title="mdiri-ai/SoduWork">SoduWork <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mdiri-ai/SoduWork/stargazers" aria-label="SoduWork · 10,437 GitHub stars" title="mdiri-ai/SoduWork · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>10,437</a>
+            <a class="stars" href="https://github.com/mdiri-ai/SoduWork/stargazers" aria-label="SoduWork · 10,359 GitHub stars" title="mdiri-ai/SoduWork · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>10,359</a>
           </div>
           <a class="preview" href="../media/soduwork.webp" data-title="SoduWork" data-source="https://github.com/mdiri-ai/SoduWork" data-label="GitHub 项目主页" aria-label="放大查看 · SoduWork">
-            <img src="../media/soduwork.webp" alt="SoduWork 演示中多个 Agent 分工处理同一项任务。" width="1200" height="675">
+            <img src="../media/soduwork.webp" alt="SoduWork 演示中多个 Agent 分工处理同一项任务。" width="1200" height="675" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>可私有部署的团队工作台。团队可以让多个 AI Agent 分工处理任务，再一起验收成果。</p>
-          <p class="work">我修复了图片保存和 ZIP 导出的问题。现在即使磁盘不支持硬链接，也能保存图片，压缩包也能跨文件系统导出。</p>
+          <p>团队可以在自部署的工作台上分配任务，验收多个 AI Agent 的工作成果。</p>
+          <p class="work">我让图片能保存到不支持硬链接的磁盘，也修复了跨文件系统导出 ZIP 的问题。</p>
           <div class="repo-links">
             <a href="https://github.com/mdiri-ai/SoduWork#readme" aria-label="SoduWork · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://www.soduwork.ai/">官网</a>
-            <div class="pr-links" aria-label="2 个 PR 已合并">
-                <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" title="修复图片保存" aria-label="SoduWork #1589 · 修复图片保存"><b>#1589</b></a>
-                <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" title="修复执行器探测和 ZIP 导出" aria-label="SoduWork #1574 · 修复执行器探测和 ZIP 导出"><b>#1574</b></a>
-            </div>
+            <a href="https://www.soduwork.ai">官网</a>
+            <a class="merged" href="https://github.com/mdiri-ai/SoduWork/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="soduwork">2 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo deskdive">
+        <article class="repo deskdive" id="repo-deskdive">
           <div class="repo-title">
             <h3><a href="https://github.com/lymvista/DeskDive" title="lymvista/DeskDive">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 5,112 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>5,112</a>
+            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 6,417 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>6,417</a>
           </div>
           <a class="preview" href="../media/deskdive.webp" data-title="DeskDive" data-source="https://github.com/lymvista/DeskDive" data-label="GitHub 项目主页" aria-label="放大查看 · DeskDive">
             <img src="../media/deskdive.webp" alt="DeskDive 在桌面上操作绘图应用。" width="1280" height="720" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>用 Rust 编写的桌面控制工具，让 Agent 操作 Windows、macOS 和 Linux 应用。</p>
-          <p class="work">我给窗口切换加了重名检查，避免 Agent 在重试时把输入发到另一个同名窗口。</p>
+          <p>用 Rust 编写的桌面控制工具，支持 Windows、macOS 和 Linux。</p>
+          <p class="work">我给窗口切换加了重名检查，避免重试时把输入发到另一个同名窗口。</p>
           <div class="repo-links">
             <a href="https://github.com/lymvista/DeskDive#readme" aria-label="DeskDive · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <a href="https://lymvista.github.io/DeskDive/">官网</a>
-            <details>
-              <summary>4 个 PR 已合并</summary>
-              <div class="pr-links">
-                <a href="https://github.com/lymvista/DeskDive/pull/204" title="检查同名窗口" aria-label="DeskDive #204 · 检查同名窗口"><b>#204</b><span>检查同名窗口</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/205" title="保留 MCP 命令中的 HUD 设置" aria-label="DeskDive #205 · 保留 MCP 命令中的 HUD 设置"><b>#205</b><span>保留 MCP 命令中的 HUD 设置</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/206" title="修正 Windows 安装命令" aria-label="DeskDive #206 · 修正 Windows 安装命令"><b>#206</b><span>修正 Windows 安装命令</span></a>
-                <a href="https://github.com/lymvista/DeskDive/pull/207" title="重置 Gemini 测试超时" aria-label="DeskDive #207 · 重置 Gemini 测试超时"><b>#207</b><span>重置 Gemini 测试超时</span></a>
-              </div>
-            </details>
+            <a href="https://deskdive.dev/">官网</a>
+            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="deskdive">4 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo bob">
+        <article class="repo bob" id="repo-bob">
           <div class="repo-title">
             <h3><a href="https://github.com/Bndrwe/bob" title="Bndrwe/bob">Bob <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 2,933 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,933</a>
+            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 4,175 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>4,175</a>
           </div>
           <a class="preview" href="../media/bob.webp" data-title="Bob" data-source="https://github.com/Bndrwe/bob" data-label="GitHub 项目主页" aria-label="放大查看 · Bob">
             <img src="../media/bob.webp" alt="Bob 渲染对比示例中的球体与金属立方体。" width="640" height="480" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
           <p>让 AI Agent 通过脚本建模、制作动画和渲染图像的 3D 引擎。</p>
-          <p class="work">我新增了面内缩和 Surface Nets 网格重建功能，也加快了旋转体的圆角计算。</p>
+          <p class="work">我新增了面内缩和网格重建功能，还加快了旋转体的圆角计算。</p>
           <div class="repo-links">
             <a href="https://github.com/Bndrwe/bob#readme" aria-label="Bob · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <details>
-              <summary>13 个 PR 已合并</summary>
-              <div class="pr-links">
-                <a href="https://github.com/Bndrwe/bob/pull/101" title="新增面内缩与凹凸效果" aria-label="Bob #101 · 新增面内缩与凹凸效果"><b>#101</b><span>新增面内缩与凹凸效果</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/102" title="新增 Surface Nets 网格重建" aria-label="Bob #102 · 新增 Surface Nets 网格重建"><b>#102</b><span>新增 Surface Nets 网格重建</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/82" title="先处理轮廓再生成旋转体" aria-label="Bob #82 · 先处理轮廓再生成旋转体"><b>#82</b><span>先处理轮廓再生成旋转体</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/108" title="保留 STL 导出的锐边" aria-label="Bob #108 · 保留 STL 导出的锐边"><b>#108</b><span>保留 STL 导出的锐边</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/107" title="校正折射界面的辐射亮度" aria-label="Bob #107 · 校正折射界面的辐射亮度"><b>#107</b><span>校正折射界面的辐射亮度</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/105" title="按零件尺寸调整倒角容差" aria-label="Bob #105 · 按零件尺寸调整倒角容差"><b>#105</b><span>按零件尺寸调整倒角容差</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/103" title="恢复 OptiX 组合枢轴" aria-label="Bob #103 · 恢复 OptiX 组合枢轴"><b>#103</b><span>恢复 OptiX 组合枢轴</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/100" title="统一地形网格对角线的选择" aria-label="Bob #100 · 统一地形网格对角线的选择"><b>#100</b><span>统一地形网格对角线的选择</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/99" title="修复 Windows 原生构建" aria-label="Bob #99 · 修复 Windows 原生构建"><b>#99</b><span>修复 Windows 原生构建</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/98" title="测试 GLB 混合索引位宽" aria-label="Bob #98 · 测试 GLB 混合索引位宽"><b>#98</b><span>测试 GLB 混合索引位宽</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/80" title="拆分失败的倒角批次" aria-label="Bob #80 · 拆分失败的倒角批次"><b>#80</b><span>拆分失败的倒角批次</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/78" title="限制薄壁轮廓的内缩量" aria-label="Bob #78 · 限制薄壁轮廓的内缩量"><b>#78</b><span>限制薄壁轮廓的内缩量</span></a>
-                <a href="https://github.com/Bndrwe/bob/pull/68" title="保留 PNG 预览的边缘" aria-label="Bob #68 · 保留 PNG 预览的边缘"><b>#68</b><span>保留 PNG 预览的边缘</span></a>
-              </div>
-            </details>
+            <a href="https://github.com/bndrwe/bob/releases/latest">版本</a>
+            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="bob">15 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
-        <article class="repo opentv">
+        <article class="repo opentv" id="repo-opentv">
           <div class="repo-title">
             <h3><a href="https://github.com/nexu-io/opentv" title="nexu-io/opentv">OpenTV <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,116 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,116</a>
+            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,591 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,591</a>
           </div>
           <a class="preview" href="../media/opentv.webp" data-title="OpenTV" data-source="https://github.com/nexu-io/opentv" data-label="GitHub 项目主页" aria-label="放大查看 · OpenTV">
             <img src="../media/opentv.webp" alt="我为 OpenTV 搭建的地铁站台场景，用双机位演示人物从立柱后出现的镜头，见 PR #689。" width="768" height="768" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
-          <p>面向短剧创作的 AI 视频工作台，支持搭建场景、设计运镜和剪辑。</p>
-          <p class="work">我搭建了图中的地铁站台，用来演示双机位运镜，还修复了导出时误选原片的问题。</p>
+          <p>面向短剧创作的 AI 视频工作台，支持搭景、运镜和剪辑。</p>
+          <p class="work">我搭建了图中的地铁站台，用来演示双机位运镜，还接入了自定义 ComfyUI 图像工作流。</p>
           <div class="repo-links">
             <a href="https://github.com/nexu-io/opentv#readme" aria-label="OpenTV · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
-            <details>
-              <summary>11 个 PR 已合并</summary>
-              <div class="pr-links">
-                <a href="https://github.com/nexu-io/opentv/pull/689" title="新增双机位地铁站台场景" aria-label="OpenTV #689 · 新增双机位地铁站台场景"><b>#689</b><span>新增双机位地铁站台场景</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/768" title="优先导出 ComfyUI 成片" aria-label="OpenTV #768 · 优先导出 ComfyUI 成片"><b>#768</b><span>优先导出 ComfyUI 成片</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/772" title="校验 Local H3 连接响应" aria-label="OpenTV #772 · 校验 Local H3 连接响应"><b>#772</b><span>校验 Local H3 连接响应</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/765" title="重连时恢复 H3 设置" aria-label="OpenTV #765 · 重连时恢复 H3 设置"><b>#765</b><span>重连时恢复 H3 设置</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/696" title="支持 Windows 快照长路径" aria-label="OpenTV #696 · 支持 Windows 快照长路径"><b>#696</b><span>支持 Windows 快照长路径</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/694" title="隔离 Windows 测试目录" aria-label="OpenTV #694 · 隔离 Windows 测试目录"><b>#694</b><span>隔离 Windows 测试目录</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/692" title="编辑器就绪后显示草稿提醒" aria-label="OpenTV #692 · 编辑器就绪后显示草稿提醒"><b>#692</b><span>编辑器就绪后显示草稿提醒</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/691" title="用 CI 浏览器测试定价与会员功能" aria-label="OpenTV #691 · 用 CI 浏览器测试定价与会员功能"><b>#691</b><span>用 CI 浏览器测试定价与会员功能</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/690" title="按名称或端口发现本地 H3" aria-label="OpenTV #690 · 按名称或端口发现本地 H3"><b>#690</b><span>按名称或端口发现本地 H3</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/684" title="鉴权失败时停止轮询" aria-label="OpenTV #684 · 鉴权失败时停止轮询"><b>#684</b><span>鉴权失败时停止轮询</span></a>
-                <a href="https://github.com/nexu-io/opentv/pull/683" title="新增韩剧爱情场景的反应节奏示例" aria-label="OpenTV #683 · 新增韩剧爱情场景的反应节奏示例"><b>#683</b><span>新增韩剧爱情场景的反应节奏示例</span></a>
-              </div>
-            </details>
+            <a href="https://open-design.ai/studio/short-drama">官网</a>
+            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="opentv">27 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+        </article>
+        <article class="repo mobilecli" id="repo-mobilecli">
+          <div class="repo-title">
+            <h3><a href="https://github.com/mobile-next/mobilecli" title="mobile-next/mobilecli">mobilecli <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 354 GitHub stars" title="mobile-next/mobilecli · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>354</a>
+          </div>
+          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" aria-label="查看 mobilecli 命令示例">
+            <span><i></i><i></i><i></i> mobilecli</span>
+            <code><b>$</b> mobilecli devices<br><b>$</b> mobilecli snapshot<br><b>$</b> mobilecli screenshot</code>
+          </a>
+          <p>用命令行管理 iOS 和 Android 设备，测试移动应用。</p>
+          <p class="work">我修复了 Windows 上的误判。后台进程已经退出时，工具不再多等 10 秒才报告超时。</p>
+          <div class="repo-links">
+            <a href="https://github.com/mobile-next/mobilecli#readme" aria-label="mobilecli · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
+            <a href="https://mobilenext.ai">官网</a>
+            <a class="merged" href="https://github.com/mobile-next/mobilecli/pull/680">PR #680 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
           </div>
         </article>
       </div>
     </section>
     <section id="research">
       <div class="heading" id="research-interest"><h2>精选论文</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=zh-CN">谷歌学术 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-      <p id="publications">之前我为辅助驾驶训练多模态模型，研究怎样让模型同时理解车内的驾驶员和车外的路况。</p>
+      <p id="publications">我曾参与辅助驾驶多模态模型的训练，让模型结合视频和传感器数据，判断驾驶员状态与路况。</p>
       <div class="papers">
         <article>
           <a class="preview" href="../media/mmtl-uniad.webp" data-title="MMTL-UniAD" data-source="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg" data-label="原始结构图" aria-label="放大查看 · MMTL-UniAD">
@@ -217,6 +220,7 @@
               <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">论文原文</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">代码</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">模型结构图</a>
+              <a href="../media/mmtl-uniad.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
               <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 次引用">被引 34 次</a>
             </div>
           </div>
@@ -229,12 +233,13 @@
           <div>
             <span class="venue">IEEE TCSS · 2024</span>
             <h3><a href="https://doi.org/10.1109/TCSS.2024.3411486">FMDNet <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <p>我们把道路图像与车速、加速度、车身姿态结合起来，识别不同驾驶行为。在 UAH-DriveSet 数据集上，模型的 F1 分数达到 99.0%。</p>
+            <p>我们把道路图像与车速、加速度、车身姿态结合起来，识别不同驾驶行为。在 UAH-DriveSet 数据集上，模型的 F1 分数达到 <strong>99.0%</strong>。</p>
             <div class="resources">
               <a href="https://doi.org/10.1109/TCSS.2024.3411486">论文原文</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet">代码</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">模型结构图</a>
-              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 38 次引用">被引 38 次</a>
+              <a href="../media/fmdnet.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 39 次引用">被引 39 次</a>
             </div>
           </div>
         </article>
@@ -246,17 +251,18 @@
           <div>
             <span class="venue">IEEE T-ITS · 2025</span>
             <h3><a href="https://doi.org/10.1109/TITS.2025.3556852">UMD-Net <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <p>我们训练 UMD-Net，让它根据场景动态调整不同输入的权重。在 AIDE 数据集的交通场景识别任务上，准确率达到 95.31%。</p>
+            <p>我们训练 UMD-Net，让它根据场景动态调整不同输入的权重。在 AIDE 数据集的交通场景识别任务上，准确率达到 <strong>95.31%</strong>。</p>
             <div class="resources">
               <a href="https://doi.org/10.1109/TITS.2025.3556852">论文原文</a>
               <a href="https://github.com/YichengQiao/UDM-Net">代码</a>
               <a href="https://github.com/YichengQiao/UDM-Net/blob/main/Main.py">模型实现</a>
+              <a href="../media/umd-net.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
               <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 次引用">被引 13 次</a>
             </div>
           </div>
         </article>
       </div>
-      <p class="source-note">引用数据来自 OpenAlex，统计于 2026 年 12 月。</p>
+      <p class="source-note">引用数据来自 OpenAlex，统计于 2026 年 12 月 26 日。</p>
     </section>
     <section id="projects">
       <div class="heading"><h2>个人项目</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">全部仓库 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
@@ -341,6 +347,103 @@
         <p id="demo-summary">AirPilot 预览标题修改，等待确认后写入便笺，再指向保存按钮。演示来自桌面测试的八张截图，每步两秒。</p>
       </dialog>
     </section>
+    <dialog class="sheet" id="changes" aria-labelledby="changes-title">
+      <div class="panel-head"><strong id="changes-title">已合并的 PR</strong><form method="dialog"><button aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="filters">
+        <select aria-label="仓库">
+          <option value="">全部项目</option>
+          <option value="orca">Orca (6)</option>
+          <option value="mobile-mcp">Mobile MCP (1)</option>
+          <option value="soduwork">SoduWork (2)</option>
+          <option value="deskdive">DeskDive (4)</option>
+          <option value="bob">Bob (15)</option>
+          <option value="opentv">OpenTV (27)</option>
+          <option value="mobilecli">mobilecli (1)</option>
+        </select>
+        <input type="search" aria-label="搜索 PR" placeholder="搜索关键词或 PR 编号">
+      </div>
+      <div class="list-meta"><output aria-live="polite"></output><a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+-user%3AYichengQiao&amp;type=pullrequests">GitHub <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
+      <div class="pr-links">
+        <a href="https://github.com/stablyai/orca/pull/79016" data-slug="orca"><b>Orca <span>#79016</span></b><span>修复已关闭的对话阻止工作区休眠的问题</span><time datetime="2026-12-26">2026-12-26</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79077" data-slug="orca"><b>Orca <span>#79077</span></b><span>让多行脚本标签显示实际执行的命令</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79196" data-slug="orca"><b>Orca <span>#79196</span></b><span>将 Grok 的流式回复保留在同一条消息里</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/mobile-next/mobilecli/pull/680" data-slug="mobilecli"><b>mobilecli <span>#680</span></b><span>修正 Windows 进程退出状态判断</span><time datetime="2026-12-25">2026-12-25</time></a>
+        <a href="https://github.com/stablyai/orca/pull/78920" data-slug="orca"><b>Orca <span>#78920</span></b><span>在手机上显示并放大 Markdown 表格中的图片</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/182" data-slug="bob"><b>Bob <span>#182</span></b><span>避免同名 PNG 帧和静态图片相互覆盖</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/863" data-slug="opentv"><b>OpenTV <span>#863</span></b><span>轮询超时后取消已提交的 ComfyUI 请求</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/854" data-slug="opentv"><b>OpenTV <span>#854</span></b><span>补载 SGLang 或 Tela 模型后允许重试</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/861" data-slug="opentv"><b>OpenTV <span>#861</span></b><span>停止生成视频时取消待处理的 Tela 任务</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/858" data-slug="opentv"><b>OpenTV <span>#858</span></b><span>区分 H3 首尾帧和参考图</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/856" data-slug="opentv"><b>OpenTV <span>#856</span></b><span>把画布上的负面提示词传入 ComfyUI 视频工作流</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/855" data-slug="opentv"><b>OpenTV <span>#855</span></b><span>避免 HTML 或 JSON 响应覆盖 H3 视频文件</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/767" data-slug="opentv"><b>OpenTV <span>#767</span></b><span>接通 ComfyUI 生成节点与原生 SaveVideo 输入</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/686" data-slug="opentv"><b>OpenTV <span>#686</span></b><span>支持自定义 ComfyUI 图像工作流</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/821" data-slug="opentv"><b>OpenTV <span>#821</span></b><span>显示真正报错的 ComfyUI 节点</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/823" data-slug="opentv"><b>OpenTV <span>#823</span></b><span>在生成镜头前提示参考图超量</span><time datetime="2026-12-24">2026-12-24</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79299" data-slug="orca"><b>Orca <span>#79299</span></b><span>修复旧版 Bash 获取启动锁后无法退出的问题</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/stablyai/orca/pull/79275" data-slug="orca"><b>Orca <span>#79275</span></b><span>说明添加或保存工具时何时会执行命令</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/79" data-slug="bob"><b>Bob <span>#79</span></b><span>保留薄切片并修复远离原点时切面未封闭的问题</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/770" data-slug="opentv"><b>OpenTV <span>#770</span></b><span>停止本地生成时取消对应的 ComfyUI 请求</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/766" data-slug="opentv"><b>OpenTV <span>#766</span></b><span>保存视频前检查 Tela 和 SGLang 任务状态</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/779" data-slug="opentv"><b>OpenTV <span>#779</span></b><span>在启动 H3 生成前检查取消状态</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/802" data-slug="opentv"><b>OpenTV <span>#802</span></b><span>在切换目录前解析 H3 的 Vulkan 相对路径</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/777" data-slug="opentv"><b>OpenTV <span>#777</span></b><span>保留 H3 视频帧及 Ref2VA 的输入顺序</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/775" data-slug="opentv"><b>OpenTV <span>#775</span></b><span>拦截 Tela 和 SGLang 的空视频文件</span><time datetime="2026-12-23">2026-12-23</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/98" data-slug="bob"><b>Bob <span>#98</span></b><span>测试 GLB 混合索引位宽</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/101" data-slug="bob"><b>Bob <span>#101</span></b><span>新增面内缩与凹凸效果</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/103" data-slug="bob"><b>Bob <span>#103</span></b><span>恢复 OptiX 组合枢轴</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/108" data-slug="bob"><b>Bob <span>#108</span></b><span>保留 STL 导出的锐边</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/107" data-slug="bob"><b>Bob <span>#107</span></b><span>校正折射界面的辐射亮度</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/100" data-slug="bob"><b>Bob <span>#100</span></b><span>统一地形网格对角线的选择</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/99" data-slug="bob"><b>Bob <span>#99</span></b><span>修复 Windows 原生构建</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/102" data-slug="bob"><b>Bob <span>#102</span></b><span>新增 Surface Nets 网格重建</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/772" data-slug="opentv"><b>OpenTV <span>#772</span></b><span>校验 Local H3 连接响应</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/768" data-slug="opentv"><b>OpenTV <span>#768</span></b><span>优先导出 ComfyUI 成片</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/765" data-slug="opentv"><b>OpenTV <span>#765</span></b><span>重连时恢复 H3 设置</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/691" data-slug="opentv"><b>OpenTV <span>#691</span></b><span>用 CI 浏览器测试定价与会员功能</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/692" data-slug="opentv"><b>OpenTV <span>#692</span></b><span>编辑器就绪后显示草稿提醒</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/689" data-slug="opentv"><b>OpenTV <span>#689</span></b><span>新增双机位地铁站台场景</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/683" data-slug="opentv"><b>OpenTV <span>#683</span></b><span>新增韩剧爱情场景的反应节奏示例</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/690" data-slug="opentv"><b>OpenTV <span>#690</span></b><span>按名称或端口发现本地 H3</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/694" data-slug="opentv"><b>OpenTV <span>#694</span></b><span>隔离 Windows 测试目录</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/684" data-slug="opentv"><b>OpenTV <span>#684</span></b><span>鉴权失败时停止轮询</span><time datetime="2026-12-22">2026-12-22</time></a>
+        <a href="https://github.com/mobile-next/mobile-mcp/pull/623" data-slug="mobile-mcp"><b>Mobile MCP <span>#623</span></b><span>解析 Android 界面 XML</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/105" data-slug="bob"><b>Bob <span>#105</span></b><span>按零件尺寸调整倒角容差</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/nexu-io/opentv/pull/696" data-slug="opentv"><b>OpenTV <span>#696</span></b><span>支持 Windows 快照长路径</span><time datetime="2026-12-21">2026-12-21</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/204" data-slug="deskdive"><b>DeskDive <span>#204</span></b><span>检查同名窗口</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/205" data-slug="deskdive"><b>DeskDive <span>#205</span></b><span>保留 MCP 命令中的 HUD 设置</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/206" data-slug="deskdive"><b>DeskDive <span>#206</span></b><span>修正 Windows 安装命令</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/lymvista/DeskDive/pull/207" data-slug="deskdive"><b>DeskDive <span>#207</span></b><span>重置 Gemini 测试超时</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/78" data-slug="bob"><b>Bob <span>#78</span></b><span>限制薄壁轮廓的内缩量</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/80" data-slug="bob"><b>Bob <span>#80</span></b><span>拆分失败的倒角批次</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/82" data-slug="bob"><b>Bob <span>#82</span></b><span>先处理轮廓再生成旋转体</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/Bndrwe/bob/pull/68" data-slug="bob"><b>Bob <span>#68</span></b><span>保留 PNG 预览的边缘</span><time datetime="2026-12-20">2026-12-20</time></a>
+        <a href="https://github.com/mdiri-ai/SoduWork/pull/1589" data-slug="soduwork"><b>SoduWork <span>#1589</span></b><span>修复图片保存</span><time datetime="2026-12-03">2026-12-03</time></a>
+        <a href="https://github.com/mdiri-ai/SoduWork/pull/1574" data-slug="soduwork"><b>SoduWork <span>#1574</span></b><span>修复执行器探测和 ZIP 导出</span><time datetime="2026-11-30">2026-11-30</time></a>
+        <p hidden>没有匹配的 PR。试试其他关键词，或切换到全部项目。</p>
+      </div>
+    </dialog>
+    <dialog class="sheet" id="comparison" aria-labelledby="fix-title">
+      <div class="panel-head"><strong id="fix-title">Orca</strong><form method="dialog"><button aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="example" id="fix-desk" hidden>
+        <h3>让一条回复不再被拆成五条消息</h3>
+        <p>Grok 在回复片段间发出的空事件，曾把同一句话拆成五条消息。我让 Orca 在分配消息编号前跳过这些空事件。</p>
+        <div class="comparison-pair">
+          <figure><figcaption>修复前</figcaption><img data-src="../media/orca-desk-before.png" alt="同一条回复被拆分成五条。"></figure>
+          <figure><figcaption>修复后</figcaption><img data-src="../media/orca-desk-after.png" alt="一条完整回复。"></figure>
+        </div>
+        <a href="https://github.com/stablyai/orca/pull/79196">在 GitHub 查看 · #79196 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <div class="example" id="fix-phone" hidden>
+        <h3>在手机上查看表格里的图片</h3>
+        <p>手机上的 Markdown 表格原本只显示图片对应的文字链接。我复用了已有的看图功能，方便审阅者并排对比截图，点按放大。</p>
+        <div class="comparison-pair">
+          <figure><figcaption>修复前</figcaption><img data-src="../media/orca-phone-before.png" alt="表格里只有链接。"></figure>
+          <figure><figcaption>修复后</figcaption><img data-src="../media/orca-phone-after.png" alt="表格内并排显示两张截图。"></figure>
+        </div>
+        <a href="https://github.com/stablyai/orca/pull/78920">在 GitHub 查看 · #78920 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </dialog>
     <dialog id="viewer" aria-labelledby="viewer-title">
       <div class="panel-head">
         <strong id="viewer-title"></strong>
