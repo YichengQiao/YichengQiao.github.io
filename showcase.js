@@ -179,27 +179,50 @@ function setupActivity() {
   const projects = changes.querySelector('select');
   const search = changes.querySelector('input');
   const list = changes.querySelector('.pr-links');
+  const modes = changes.querySelectorAll('.scope button');
+  let mode = 'commit';
   const entries = [...list.querySelectorAll('a')].map(node => ({
     node,
     text: (node.dataset.slug + ' ' + node.textContent + ' ' + node.pathname).toLowerCase()
   }));
+
+  function selectMode(kind) {
+    mode = kind;
+    for (const button of modes) button.setAttribute('aria-pressed', button.dataset.kind === mode);
+    for (const option of projects.options) {
+      if (!option.value) continue;
+      const count = entries.filter(({node}) => node.dataset.slug === option.value && node.dataset.kind === mode).length;
+      option.label = option.text + ' (' + count + ')';
+      option.disabled = !count;
+    }
+    if (projects.selectedOptions[0]?.disabled) projects.value = '';
+    search.placeholder = mode === 'commit'
+      ? (chinese ? '关键词或提交哈希' : 'Keyword or commit hash')
+      : (chinese ? '关键词或 PR 编号' : 'Keyword or PR number');
+    search.value = '';
+    filter();
+  }
 
   function filter() {
     const terms = search.value.toLowerCase().trim().split(/\s+/);
     let count = 0;
     for (const {node, text} of entries) {
       const inProject = !projects.value || node.dataset.slug === projects.value;
-      node.hidden = !inProject || !terms.every(term => text.includes(term));
+      node.hidden = node.dataset.kind !== mode || !inProject || !terms.every(term => text.includes(term));
       if (!node.hidden) count++;
     }
-    changes.querySelector('output').textContent = chinese
-      ? '共 ' + count + ' 个 PR'
-      : count + (count === 1 ? ' pull request' : ' pull requests');
+    const unit = mode === 'commit'
+      ? (chinese ? ' 次提交' : count === 1 ? ' commit' : ' commits')
+      : (chinese ? ' 个已合并 PR' : count === 1 ? ' merged PR' : ' merged PRs');
+    changes.querySelector('output').textContent = count + unit;
     list.querySelector('p').hidden = count !== 0;
     list.scrollTop = 0;
   }
   search.addEventListener('input', filter);
   projects.addEventListener('change', filter);
+  for (const button of modes) button.addEventListener('click', () => {
+    if (button.dataset.kind !== mode) selectMode(button.dataset.kind);
+  });
 
   // Links still open the original GitHub pages without JavaScript or on a modified click.
   function enhance(selector, dialog, prepare) {
@@ -219,8 +242,7 @@ function setupActivity() {
   }
   enhance('[data-filter]', changes, link => {
     projects.value = link.dataset.filter;
-    search.value = '';
-    filter();
+    selectMode(link.dataset.mode);
   });
   enhance('[data-example]', comparison, link => {
     comparison.querySelector('strong').textContent = 'Orca · ' + link.querySelector('small').textContent;
