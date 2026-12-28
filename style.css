@@ -287,6 +287,7 @@ dialog video{display:block;width:100%;max-height:calc(94dvh - 152px);object-fit:
 .papers article{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:4%;padding:27px 0;border-top:1px solid var(--rule)}
 .papers .preview{aspect-ratio:2/1}
 .papers .preview img{padding:4%}
+.papers .wide-figure img{padding-right:max(4%,28px)}
 .papers .preview svg{width:25px;height:25px;padding:5px;right:6px;bottom:6px}
 .venue{font-size:13px;font-weight:650;color:var(--rust);letter-spacing:.06em}
 .papers h3{margin:4px 0 9px}

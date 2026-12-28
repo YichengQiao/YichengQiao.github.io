@@ -33,8 +33,9 @@ https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg
 FMDNet — Wenzhuo Liu, Jianli Lu, Junbin Liao, Yicheng Qiao et al., IEEE TCSS 2024.
 https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG
 
-UMD-Net — simplified illustration of the TotalNet implementation for this website.
-https://github.com/YichengQiao/UDM-Net/blob/main/Main.py
+UMD-Net — Wenzhuo Liu, Yicheng Qiao et al., IEEE T-ITS 2025.
+Figure 2. Overall network architecture of UMD-Net. Rendered from the authors' original figure.
+https://doi.org/10.1109/TITS.2025.3556852
 
 Mobile MCP and DeskDive · Apache-2.0
 
