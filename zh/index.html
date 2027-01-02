@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" href="../media/yq-ai-180.png" sizes="180x180">
   <link rel="stylesheet" href="../style.css?v=fig2">
   <script src="../theme.js"></script>
-  <link rel="stylesheet" href="../profile.css?v=1">
+  <link rel="stylesheet" href="../profile.css?v=2">
   <script defer src="../profile.js?v=1"></script>
 </head>
 <body id="top">
@@ -25,6 +25,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M20 4l-7 7M4 20l7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="work-star" viewBox="0 0 24 24"><path d="m12 2.4 2.96 6.03 6.66.97-4.82 4.7 1.14 6.64L12 17.6l-5.94 3.14 1.14-6.64L2.38 9.4l6.66-.97Z"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5-11-5Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></symbol>
@@ -64,17 +65,60 @@
     <section id="open-source" aria-labelledby="community-title">
       <div class="heading">
         <h2 id="community-title">开源贡献</h2>
-        <time datetime="2027-01-02T21:45:00+08:00" title="2027-01-02 21:45 UTC+8">截至 2027 年 1 月 2 日</time>
+        <time datetime="2027-01-02T23:18:02+08:00" title="2027-01-02 23:18:02 UTC+8">截至 2027 年 1 月 2 日</time>
       </div>
       <div class="community">
         <div>
-          <p>我参与了 Orca 和 OpenTV 的开发，改进了文件导入和视频生成的稳定性。</p>
+          <p>我为编程助手和自动化工具贡献代码。以下 PR 统计覆盖 21 个公开仓库。</p>
           <div class="totals">
             <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Apublic&amp;type=pullrequests"><strong>357</strong><span>我发起的公开 PR <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-            <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><strong>144</strong><span>已合并 <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+            <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><strong>145</strong><span>已合并 <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
           </div>
         </div>
         <div class="autumn" aria-hidden="true"><img src="../media/patrol-guide.svg" width="78" height="90" alt=""></div>
+      </div>
+      <div class="community-work" role="group" aria-label="我参与的开源项目">
+        <article class="work-lead">
+          <img src="../media/orca.webp" width="1440" height="993" alt="Orca 桌面端展示对话和代码变更，手机端同步显示对话。" decoding="async">
+          <div class="work-title">
+            <h3><a href="https://github.com/stablyai/orca"><img class="work-mark" src="../media/community/orca.png" width="256" height="256" alt="">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="231,141 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:16 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>231,141</span>
+          </div>
+          <p>我让分段传来的同一条回复完整显示在一个聊天气泡里。</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Astablyai%2Forca&amp;type=pullrequests" aria-label="我在 Orca 的贡献，52 个已合并 PR">52 个已合并 PR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/NousResearch/hermes-agent"><img class="work-mark" src="../media/community/hermes-agent.png" width="1024" height="1024" alt="">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="278,971 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:03 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>278,971</span>
+          </div>
+          <p>我让后台检查不再把已读对话标回未读。</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+repo%3ANousResearch%2Fhermes-agent&amp;type=commits" aria-label="我在 Hermes Agent 的贡献，主分支上的 23 次提交">主分支上的 23 次提交 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/mobile-next/mobile-mcp"><img class="work-mark" src="../media/community/mobile-mcp.png" width="512" height="512" alt="">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="11,764 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:24 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>11,764</span>
+          </div>
+          <p>我让智能体能从 Android 的原始 XML 中识别屏幕控件。</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Amobile-next%2Fmobile-mcp&amp;type=pullrequests" aria-label="我在 Mobile MCP 的贡献，1 个已合并 PR">1 个已合并 PR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/mdiri-ai/SoduWork"><img class="work-mark" src="../media/community/soduwork.png" width="256" height="256" alt="">SoduWork <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="10,363 GitHub Stars" title="GitHub Stars · 2027-01-02 23:19:58 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>10,363</span>
+          </div>
+          <p>我让图片也能存到不支持硬链接的磁盘上。</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Amdiri-ai%2FSoduWork&amp;type=pullrequests" aria-label="我在 SoduWork 的贡献，2 个已合并 PR">2 个已合并 PR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/lymvista/DeskDive"><img class="work-mark" src="../media/community/deskdive.png" width="128" height="128" alt="">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="7,688 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:30 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>7,688</span>
+          </div>
+          <p>我修复了窗口同名时智能体切错窗口的问题。</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Alymvista%2FDeskDive&amp;type=pullrequests" aria-label="我在 DeskDive 的贡献，7 个已合并 PR">7 个已合并 PR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
       </div>
     </section>
     <section id="research">
@@ -152,7 +196,7 @@
   <footer class="wrap">
     <span>乔亦诚 <i>·</i> 中国北京</span>
     <a href="mailto:yichengqiao21@gmail.com">yichengqiao21@gmail.com</a>
-    <a class="credits" href="../media/paper-credits.txt">图片来源</a>
+    <a class="credits" href="../media/paper-credits.txt?v=2">图片来源</a>
     <a class="back" href="#top">返回顶部 <svg><use href="#up"/></svg></a>
   </footer>
 </body>

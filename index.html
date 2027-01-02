@@ -17,7 +17,7 @@
   <link rel="apple-touch-icon" href="media/yq-ai-180.png" sizes="180x180">
   <link rel="stylesheet" href="style.css?v=fig2">
   <script src="theme.js"></script>
-  <link rel="stylesheet" href="profile.css?v=1">
+  <link rel="stylesheet" href="profile.css?v=2">
   <script defer src="profile.js?v=1"></script>
 </head>
 <body id="top">
@@ -25,6 +25,7 @@
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
     <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M4 14v6h6M20 4l-7 7M4 20l7-7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5.5 5H19v13.5"/></symbol>
+    <symbol id="work-star" viewBox="0 0 24 24"><path d="m12 2.4 2.96 6.03 6.66.97-4.82 4.7 1.14 6.64L12 17.6l-5.94 3.14 1.14-6.64L2.38 9.4l6.66-.97Z"/></symbol>
     <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2.5"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="cap" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5-11-5Zm4 2v6q7 5 14 0v-6m3-1v6"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.4"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4.2 4.2l2.2 2.2m11.2 11.2 2.2 2.2M4.2 19.8l2.2-2.2M17.6 6.4l2.2-2.2"/></symbol>
@@ -64,17 +65,60 @@
     <section id="open-source" aria-labelledby="community-title">
       <div class="heading">
         <h2 id="community-title">Open source</h2>
-        <time datetime="2027-01-02T21:45:00+08:00" title="2027-01-02 21:45 UTC+8">As of Jan 2, 2027</time>
+        <time datetime="2027-01-02T23:18:02+08:00" title="2027-01-02 23:18:02 UTC+8">As of Jan 2, 2027</time>
       </div>
       <div class="community">
         <div>
-          <p>I’ve helped make file imports in Orca and video generation in OpenTV more reliable.</p>
+          <p>I contribute to coding assistants and automation tools. These totals cover 21 public repositories.</p>
           <div class="totals">
             <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Apublic&amp;type=pullrequests"><strong>357</strong><span>public PRs I opened <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
-            <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><strong>144</strong><span>merged <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
+            <a href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic&amp;type=pullrequests"><strong>145</strong><span>merged <svg aria-hidden="true"><use href="#arrow"/></svg></span></a>
           </div>
         </div>
         <div class="autumn" aria-hidden="true"><img src="media/patrol-guide.svg" width="78" height="90" alt=""></div>
+      </div>
+      <div class="community-work" role="group" aria-label="Open source projects I contribute to">
+        <article class="work-lead">
+          <img src="media/orca.webp" width="1440" height="993" alt="Orca shows a conversation and code changes on desktop, with the same chat on mobile." decoding="async">
+          <div class="work-title">
+            <h3><a href="https://github.com/stablyai/orca"><img class="work-mark" src="media/community/orca.png" width="256" height="256" alt="">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="231,141 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:16 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>231,141</span>
+          </div>
+          <p>I fixed a bug that split one streamed reply into several chat bubbles.</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Astablyai%2Forca&amp;type=pullrequests" aria-label="My work on Orca, 52 merged PRs">52 merged PRs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/NousResearch/hermes-agent"><img class="work-mark" src="media/community/hermes-agent.png" width="1024" height="1024" alt="">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="278,971 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:03 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>278,971</span>
+          </div>
+          <p>I kept background checks from marking read chats as unread.</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+repo%3ANousResearch%2Fhermes-agent&amp;type=commits" aria-label="My work on Hermes Agent, 23 commits on main">23 commits on main <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/mobile-next/mobile-mcp"><img class="work-mark" src="media/community/mobile-mcp.png" width="512" height="512" alt="">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="11,764 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:24 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>11,764</span>
+          </div>
+          <p>I helped agents read Android screen controls from raw XML.</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Amobile-next%2Fmobile-mcp&amp;type=pullrequests" aria-label="My work on Mobile MCP, 1 merged PR">1 merged PR <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/mdiri-ai/SoduWork"><img class="work-mark" src="media/community/soduwork.png" width="256" height="256" alt="">SoduWork <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="10,363 GitHub Stars" title="GitHub Stars · 2027-01-02 23:19:58 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>10,363</span>
+          </div>
+          <p>I fixed image saving on drives that don’t support hard links.</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Amdiri-ai%2FSoduWork&amp;type=pullrequests" aria-label="My work on SoduWork, 2 merged PRs">2 merged PRs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
+        <article>
+          <div class="work-title">
+            <h3><a href="https://github.com/lymvista/DeskDive"><img class="work-mark" src="media/community/deskdive.png" width="128" height="128" alt="">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+            <span class="work-stars" role="img" aria-label="7,688 GitHub Stars" title="GitHub Stars · 2027-01-02 23:18:30 UTC+8"><svg aria-hidden="true"><use href="#work-star"/></svg>7,688</span>
+          </div>
+          <p>I stopped the agent from mixing up windows with the same title.</p>
+          <a class="work-evidence" href="https://github.com/search?q=author%3AYichengQiao+is%3Apr+is%3Amerged+is%3Apublic+repo%3Alymvista%2FDeskDive&amp;type=pullrequests" aria-label="My work on DeskDive, 7 merged PRs">7 merged PRs <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </article>
       </div>
     </section>
     <section id="research">
@@ -152,7 +196,7 @@
   <footer class="wrap">
     <span>Yicheng Qiao <i>·</i> Beijing, China</span>
     <a href="mailto:yichengqiao21@gmail.com">yichengqiao21@gmail.com</a>
-    <a class="credits" href="media/paper-credits.txt">Image credits</a>
+    <a class="credits" href="media/paper-credits.txt?v=2">Image credits</a>
     <a class="back" href="#top">Back to top <svg><use href="#up"/></svg></a>
   </footer>
 </body>
