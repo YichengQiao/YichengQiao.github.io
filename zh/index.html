@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>乔亦诚 Yicheng Qiao — AI 智能体、AI 创业与小团队公司</title>
-  <meta name="description" content="乔亦诚的个人主页。关注 AI Agent、AI 创业和小团队公司，分享个人项目、开源贡献和多模态模型训练研究。">
+  <title>乔亦诚 Yicheng Qiao — AirPilot、AI 智能体与一人创业</title>
+  <meta name="description" content="我是乔亦诚。我曾就读于密歇根州立大学（MSU）计算机科学博士项目（AI 方向），现在专注于 AI 创业和个人品牌建设。这里有我做的 Windows 助手 AirPilot，也有三道来自真实开源修复的小题。">
   <link rel="canonical" href="https://yichengqiao.github.io/zh/">
   <link rel="alternate" hreflang="zh-CN" href="https://yichengqiao.github.io/zh/">
   <link rel="alternate" hreflang="en" href="https://yichengqiao.github.io/">
   <meta property="og:title" content="乔亦诚 Yicheng Qiao">
-  <meta property="og:description" content="AI 智能体、AI 创业与小团队公司。">
+  <meta property="og:description" content="我是乔亦诚。我曾就读于密歇根州立大学（MSU）计算机科学博士项目（AI 方向），现在专注于 AI 创业和个人品牌建设。这里有我做的 Windows 助手 AirPilot，也有三道来自真实开源修复的小题。">
   <meta property="og:image" content="https://yichengqiao.github.io/images/yicheng-qiao.jpg?v=300bf924">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yichengqiao.github.io/zh/">
   <link rel="icon" href="../favicon.ico?v=yqai" sizes="16x16 32x32 48x48 64x64">
   <link rel="apple-touch-icon" href="../media/yq-ai-180.png" sizes="180x180">
-  <link rel="preload" href="../media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="../media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../style.css?v=fig2">
   <script src="../theme.js"></script>
   <script defer src="../showcase.js?v=activity28"></script>
+  <link rel="stylesheet" href="../patrol.css?v=2">
+  <script defer src="../patrol.js?v=2"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">跳到正文</a>
@@ -37,13 +37,13 @@
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
   </svg>
   <header class="wrap">
-    <a class="monogram" href="#top" aria-label="乔亦诚的主页">YQ<span>.</span></a>
+    <a class="monogram" href="#top" aria-label="YQ. · 乔亦诚的主页">YQ<span>.</span></a>
     <nav aria-label="主导航">
       <a href="#open-source">开源</a>
       <a href="#research">论文</a>
       <a href="#projects">项目</a>
     </nav>
-    <a class="language" href="../" lang="en" hreflang="en">EN</a>
+    <a class="language" href="../index.html" lang="en" hreflang="en">EN</a>
     <button id="theme" hidden type="button" aria-label="切换主题">
       <svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg>
     </button>
@@ -51,10 +51,10 @@
   <main class="wrap" id="about-me">
     <div class="intro">
       <div class="bio">
-        <p class="eyebrow"><img src="../media/yq-ai.svg" width="28" height="28" alt="">AI Agent · AI 创业 · 小团队公司</p>
+        <p class="eyebrow"><img src="../media/yq-ai.svg" width="28" height="28" alt="">AI 智能体 · 一人创业</p>
         <h1>乔亦诚<span>.</span><small lang="en">Yicheng Qiao</small></h1>
-        <p class="lead">我开发 AI Agent，探索小团队如何借助 AI 创办和运营公司。最近在为 <a href="#repo-hermes">Hermes Agent</a> 和 <a href="#repo-orca">Orca</a> 贡献代码。</p>
-        <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>密歇根州立大学（MSU）· CS (AI) PhD — quit</span></p>
+        <p class="lead">我现在专注于 AI 创业和个人品牌建设。一个人创业，哪些活能交给 AI？我给自己做了个 Windows 助手 <a href="#airpilot">AirPilot</a>。它先标出要点击的位置，等我确认再动手。</p>
+        <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>我曾就读于密歇根州立大学（MSU）计算机科学博士项目（AI 方向）。</span></p>
         <nav class="social" aria-label="联系方式与个人主页">
           <a href="https://github.com/YichengQiao"><img src="../media/github.svg" alt="">GitHub</a>
           <a href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en"><img src="../media/scholar.svg" alt="">谷歌学术</a>
@@ -69,20 +69,126 @@
     <section id="open-source">
       <div class="heading"><h2>开源贡献</h2><a class="more" data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">全部记录 <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
       <div class="snapshot">
-        <span><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">163 次提交</a> · <a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests">119 个已合并 PR</a> · 8&nbsp;个仓库</span>
-        <time datetime="2026-12-28T22:16:00+08:00" title="2026-12-28 22:16 UTC+8">GitHub · 2026 年 12 月 28 日</time>
+        <span><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">8 个仓库 · 163 次提交</a><a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests">6 个仓库 · 119 个已合并 PR</a></span>
+        <time datetime="2026-12-28T22:16:00+08:00" title="2026-12-28 22:16 UTC+8">我的贡献截至 2026 年 12 月 28 日</time>
+      </div>
+      <details id="activity-scope" class="stats">
+        <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>按仓库查看我的贡献</span><span>Stars 更新于 2027 年 1 月 2 日</span></summary>
+        <table aria-describedby="stats-note">
+          <caption class="stat-sr">各仓库的 Stars、我已合并的 PR 和我的提交</caption>
+          <thead><tr>
+            <th scope="col">仓库</th>
+            <th scope="col">Stars<time datetime="2027-01-02">2027-01-02</time></th>
+            <th scope="col">我的已合并 PR<time datetime="2026-12-28">2026-12-28</time></th>
+            <th scope="col">我的提交<time datetime="2026-12-28">2026-12-28</time></th>
+          </tr></thead>
+          <tbody>
+            <tr data-project="hermes">
+              <th scope="row"><a href="#repo-hermes" title="NousResearch/hermes-agent">Hermes Agent</a></th>
+              <td><a class="star-count" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · ≈279k 颗星 · GitHub 截图 · 2027-01-02" title="Hermes Agent · ≈279k 颗星 · GitHub 截图 · 2027-01-02">≈279k</a></td>
+              <td><span class="unlisted" aria-hidden="true">—</span><span class="stat-sr">原 PR 记录未涵盖</span></td><td><a data-filter="hermes" data-mode="commit" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" aria-label="15 次提交 · Hermes Agent · 截至 2026 年 12 月 28 日">15</a></td>
+            </tr>
+            <tr data-project="orca">
+              <th scope="row"><a href="#repo-orca" title="stablyai/orca">Orca</a></th>
+              <td><a class="star-count" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · ≈231k 颗星 · GitHub 截图 · 2027-01-02" title="Orca · ≈231k 颗星 · GitHub 截图 · 2027-01-02">≈231k</a></td>
+              <td><a data-filter="orca" data-mode="pr" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="35 个已合并 PR · Orca · 截至 2026 年 12 月 28 日">35</a></td><td><a data-filter="orca" data-mode="commit" href="#repo-orca" aria-label="35 次提交 · Orca · 截至 2026 年 12 月 28 日">35</a></td>
+            </tr>
+            <tr data-project="mobile-mcp">
+              <th scope="row"><a href="#repo-mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP</a></th>
+              <td><a class="star-count" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · ≈11.8k 颗星 · GitHub 截图 · 2027-01-02" title="Mobile MCP · ≈11.8k 颗星 · GitHub 截图 · 2027-01-02">≈11.8k</a></td>
+              <td><a data-filter="mobile-mcp" data-mode="pr" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="1 个已合并 PR · Mobile MCP · 截至 2026 年 12 月 28 日">1</a></td><td><a data-filter="mobile-mcp" data-mode="commit" href="#repo-mobile-mcp" aria-label="1 次提交 · Mobile MCP · 截至 2026 年 12 月 28 日">1</a></td>
+            </tr>
+            <tr data-project="deskdive">
+              <th scope="row"><a href="#repo-deskdive" title="lymvista/DeskDive">DeskDive</a></th>
+              <td><a class="star-count" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · ≈7.7k 颗星 · GitHub 截图 · 2027-01-02" title="DeskDive · ≈7.7k 颗星 · GitHub 截图 · 2027-01-02">≈7.7k</a></td>
+              <td><a data-filter="deskdive" data-mode="pr" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="7 个已合并 PR · DeskDive · 截至 2026 年 12 月 28 日">7</a></td><td><a data-filter="deskdive" data-mode="commit" href="#repo-deskdive" aria-label="7 次提交 · DeskDive · 截至 2026 年 12 月 28 日">7</a></td>
+            </tr>
+            <tr data-project="bob">
+              <th scope="row"><a href="#repo-bob" title="Bndrwe/bob">Bob</a></th>
+              <td><a class="star-count" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · ≈5.8k 颗星 · GitHub 截图 · 2027-01-02" title="Bob · ≈5.8k 颗星 · GitHub 截图 · 2027-01-02">≈5.8k</a></td>
+              <td><a data-filter="bob" data-mode="pr" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="15 个已合并 PR · Bob · 截至 2026 年 12 月 28 日">15</a></td><td><a data-filter="bob" data-mode="commit" href="#repo-bob" aria-label="43 次提交 · Bob · 截至 2026 年 12 月 28 日">43</a></td>
+            </tr>
+            <tr data-project="opentv">
+              <th scope="row"><a href="#repo-opentv" title="nexu-io/opentv">OpenTV</a></th>
+              <td><a class="star-count" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · ≈3k 颗星 · GitHub 截图 · 2027-01-02" title="OpenTV · ≈3k 颗星 · GitHub 截图 · 2027-01-02">≈3k</a></td>
+              <td><a data-filter="opentv" data-mode="pr" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="56 个已合并 PR · OpenTV · 截至 2026 年 12 月 28 日">56</a></td><td><a data-filter="opentv" data-mode="commit" href="#repo-opentv" aria-label="56 次提交 · OpenTV · 截至 2026 年 12 月 28 日">56</a></td>
+            </tr>
+            <tr data-project="plugins">
+              <th scope="row"><a href="#repo-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins</a></th>
+              <td><a class="star-count" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,038 颗星 · Git Star Ranking · 2027-01-02" title="Hermes Plugins · 1,038 颗星 · Git Star Ranking · 2027-01-02">1,038</a></td>
+              <td><span class="unlisted" aria-hidden="true">—</span><span class="stat-sr">原 PR 记录未涵盖</span></td><td><a data-filter="plugins" data-mode="commit" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" aria-label="1 次提交 · Hermes Plugins · 截至 2026 年 12 月 28 日">1</a></td>
+            </tr>
+            <tr data-project="mobilecli">
+              <th scope="row"><a href="#repo-mobilecli" title="mobile-next/mobilecli">mobilecli</a></th>
+              <td><a class="star-count" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 355 颗星 · Git Star Ranking · 2027-01-02" title="mobilecli · 355 颗星 · Git Star Ranking · 2027-01-02">355</a></td>
+              <td><a data-filter="mobilecli" data-mode="pr" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="5 个已合并 PR · mobilecli · 截至 2026 年 12 月 28 日">5</a></td><td><a data-filter="mobilecli" data-mode="commit" href="#repo-mobilecli" aria-label="5 次提交 · mobilecli · 截至 2026 年 12 月 28 日">5</a></td>
+            </tr>
+          </tbody>
+          <tfoot><tr>
+            <th scope="row">合计</th>
+            <td></td>
+            <td><a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests" aria-label="119 个已合并 PR，涵盖 6 个仓库">119</a></td>
+            <td><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits" aria-label="163 次提交，涵盖 8 个仓库">163</a></td>
+          </tr></tfoot>
+        </table>
+        <div id="stats-note">
+          <p>点 PR 或提交数就能查看我的记录。原来的 PR 检索只覆盖六个仓库，横线表示该仓库未纳入检索。</p>
+          <p>≈ 表示 GitHub 截图中的 Stars 约数。另两项 Stars 来自 Git Star Ranking，分别见 <a href="https://git-star-ranking.com/NousResearch">Hermes Plugins</a> 和 <a href="https://git-star-ranking.com/mobile-next">mobilecli</a>。</p>
+        </div>
+      </details>
+      <div class="trail" id="bug-trail" data-current="orca">
+        <div class="trail-board">
+          <div class="trail-art" aria-hidden="true"><img class="trail-guide" src="../media/patrol-guide.svg" width="78" height="90" alt=""></div>
+          <div class="trail-stops" role="navigation" aria-label="选择一处我的开源修复">
+            <a id="stop-orca" data-stop="orca" href="#clue-orca"><span><b>01</b> Orca</span></a>
+            <a id="stop-hermes" data-stop="hermes" href="#clue-hermes"><span><b>02</b> Hermes</span></a>
+            <a id="stop-deskdive" data-stop="deskdive" href="#clue-deskdive"><span><b>03</b> DeskDive</span></a>
+          </div>
+        </div>
+        <div class="trail-notes">
+          <div id="clue-orca" class="trail-case">
+            <a class="trail-source" href="https://github.com/stablyai/orca/pull/79196">Orca · #79196 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>为什么问号单独发了一条消息？</h3>
+            <div class="clue fragments" lang="en"><span>Hi</span><span>! What should</span><span>I start</span><span>on</span><span>?</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>看我怎么修</span><span>收起答案</span></summary>
+              <p>Grok 的流式回复里夹着空事件，把一句话拆成了五条。我让 Orca 先跳过空事件，再分配消息编号。<a href="https://github.com/stablyai/orca/pull/79196" data-example="desk">看前后截图 <small>#79196</small></a></p>
+            </details>
+          </div>
+          <div id="clue-hermes" class="trail-case">
+            <a class="trail-source" href="https://github.com/NousResearch/hermes-agent/commit/be296b2d292102ec080376786ad8930e75568229">Hermes Agent · be296b2d <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>没人回我，未读红点怎么又亮了？</h3>
+            <div class="clue pulse"><span>已读</span> → 没有新消息 → <span>未读</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>看我怎么修</span><span>收起答案</span></summary>
+              <p>原来是后台的一次心跳。我让这类维护事件不再把读过的对话重新标成未读。</p>
+            </details>
+          </div>
+          <div id="clue-deskdive" class="trail-case">
+            <a class="trail-source" href="https://github.com/lymvista/DeskDive/pull/204">DeskDive · #204 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>两个窗口都叫「便笺」，该切到哪一个？</h3>
+            <div class="clue twins"><span>便笺</span><span>便笺</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>看我怎么修</span><span>收起答案</span></summary>
+              <p>只看标题分不出来。我给 DeskDive 加了同名检查，让它在切换窗口时能发现这种歧义。</p>
+            </details>
+          </div>
+          <div aria-live="polite" class="trail-bonus">
+            <a hidden href="#cube">三处修复都找到了。来解一道立方体谜题？ <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+        </div>
       </div>
       <div class="featured">
         <article class="repo hermes" id="repo-hermes">
-          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-agent" title="NousResearch/hermes-agent">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · 276,824 GitHub stars" title="NousResearch/hermes-agent · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>276,824</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-agent" title="NousResearch/hermes-agent">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · ≈279k 颗星 · GitHub 截图 · 2027-01-02" title="Hermes Agent · ≈279k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈279k</a></div>
           <a class="preview" href="../media/hermes.webp" data-title="Hermes Agent" data-source="https://github.com/NousResearch/hermes-agent" data-label="GitHub 项目主页" aria-label="放大查看 · Hermes Agent"><img src="../media/hermes.webp" width="1440" height="1039" alt="Hermes Agent 的对话界面与工具调用记录。"><svg aria-hidden="true"><use href="#expand"/></svg></a>
           <p>能记住偏好、把重复任务整理成可复用技能的 AI 助手。</p>
           <h4>我的改动 · 代码提交</h4>
           <div class="fixes"><a href="https://github.com/NousResearch/hermes-agent/commit/be296b2d292102ec080376786ad8930e75568229"><svg aria-hidden="true"><use href="#commit"/></svg><span>防止后台心跳把已读对话重新标为未读</span><small>be296b2d</small><svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/NousResearch/hermes-agent/commit/70af55f7621fdc6f95948320663b36ebe1935764"><svg aria-hidden="true"><use href="#commit"/></svg><span>重连后补回断线期间错过的消息</span><small>70af55f7</small><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-agent#readme" aria-label="Hermes Agent · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://hermesagent.com/">官网</a><a class="merged" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" data-filter="hermes" data-mode="commit">15 次提交 <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-agent#readme" aria-label="Hermes Agent · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://hermesagent.com/">官网</a><a class="merged" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" aria-label="15 次提交 · Hermes Agent · 截至 2026 年 12 月 28 日" title="15 次提交 · Hermes Agent · 截至 2026 年 12 月 28 日" data-filter="hermes" data-mode="commit">15 次提交 <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
         </article>
         <article class="repo orca" id="repo-orca">
-          <div class="repo-title"><h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · 218,999 GitHub stars" title="stablyai/orca · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>218,999</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · ≈231k 颗星 · GitHub 截图 · 2027-01-02" title="Orca · ≈231k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈231k</a></div>
           <a class="preview" href="../media/orca.webp" data-title="Orca" data-source="https://github.com/stablyai/orca" data-label="GitHub 项目主页" aria-label="放大 Orca 项目图">
             <img src="../media/orca.webp" alt="Orca 桌面端和手机端展示 Agent 对话和代码改动。" width="1440" height="993">
             <svg aria-hidden="true"><use href="#expand"/></svg>
@@ -100,7 +206,7 @@
           <div class="repo-links">
             <a href="https://github.com/stablyai/orca#readme" aria-label="Orca · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://orca.dev">官网</a>
-            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="orca" data-mode="pr">35 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="35 个已合并 PR · Orca · 截至 2026 年 12 月 28 日" title="35 个已合并 PR · Orca · 截至 2026 年 12 月 28 日" data-filter="orca" data-mode="pr">35 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
       </div>
@@ -108,7 +214,7 @@
         <article class="repo mobile-mcp" id="repo-mobile-mcp">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,641 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,641</a>
+            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · ≈11.8k 颗星 · GitHub 截图 · 2027-01-02" title="Mobile MCP · ≈11.8k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈11.8k</a>
           </div>
           <a class="preview" href="../media/mobile-mcp.webp" data-title="Mobile MCP" data-source="https://github.com/mobile-next/mobile-mcp" data-label="GitHub 项目主页" aria-label="放大查看 · Mobile MCP">
             <img src="../media/mobile-mcp.webp" alt="Mobile MCP 将 iOS 模拟器画面和编程助手并排显示。" width="1600" height="938" loading="lazy">
@@ -119,30 +225,30 @@
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobile-mcp#readme" aria-label="Mobile MCP · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://mobilenext.ai">官网</a>
-            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="mobile-mcp" data-mode="pr">1 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="1 个已合并 PR · Mobile MCP · 截至 2026 年 12 月 28 日" title="1 个已合并 PR · Mobile MCP · 截至 2026 年 12 月 28 日" data-filter="mobile-mcp" data-mode="pr">1 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo deskdive" id="repo-deskdive">
           <div class="repo-title">
             <h3><a href="https://github.com/lymvista/DeskDive" title="lymvista/DeskDive">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 6,795 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>6,795</a>
+            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · ≈7.7k 颗星 · GitHub 截图 · 2027-01-02" title="DeskDive · ≈7.7k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈7.7k</a>
           </div>
           <a class="preview" href="../media/deskdive.webp" data-title="DeskDive" data-source="https://github.com/lymvista/DeskDive" data-label="GitHub 项目主页" aria-label="放大查看 · DeskDive">
             <img src="../media/deskdive.webp" alt="DeskDive 在桌面上操作绘图应用。" width="1280" height="720" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
           <p>用 Rust 编写的桌面控制工具，支持 Windows、macOS 和 Linux。</p>
-          <p class="work">我修复了同名窗口切换的问题，也让安装诊断能区分 Python 版本不兼容和依赖包缺失。</p>
+          <p class="work">我为窗口切换加了<a href="#clue-deskdive">同名检查</a>，也让安装诊断能区分 Python 版本不兼容和依赖包缺失。</p>
           <div class="repo-links">
             <a href="https://github.com/lymvista/DeskDive#readme" aria-label="DeskDive · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://deskdive.dev/">官网</a>
-            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="deskdive" data-mode="pr">7 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="7 个已合并 PR · DeskDive · 截至 2026 年 12 月 28 日" title="7 个已合并 PR · DeskDive · 截至 2026 年 12 月 28 日" data-filter="deskdive" data-mode="pr">7 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo bob" id="repo-bob">
           <div class="repo-title">
             <h3><a href="https://github.com/Bndrwe/bob" title="Bndrwe/bob">Bob <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 4,507 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>4,507</a>
+            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · ≈5.8k 颗星 · GitHub 截图 · 2027-01-02" title="Bob · ≈5.8k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈5.8k</a>
           </div>
           <a class="preview" href="../media/bob.webp" data-title="Bob" data-source="https://github.com/Bndrwe/bob" data-label="GitHub 项目主页" aria-label="放大查看 · Bob">
             <img src="../media/bob.webp" alt="Bob 渲染对比示例中的球体与金属立方体。" width="640" height="480" loading="lazy">
@@ -153,13 +259,13 @@
           <div class="repo-links">
             <a href="https://github.com/Bndrwe/bob#readme" aria-label="Bob · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://github.com/bndrwe/bob/releases/latest">版本</a>
-            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="bob" data-mode="pr">15 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="15 个已合并 PR · Bob · 截至 2026 年 12 月 28 日" title="15 个已合并 PR · Bob · 截至 2026 年 12 月 28 日" data-filter="bob" data-mode="pr">15 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo opentv" id="repo-opentv">
           <div class="repo-title">
             <h3><a href="https://github.com/nexu-io/opentv" title="nexu-io/opentv">OpenTV <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,756 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,756</a>
+            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · ≈3k 颗星 · GitHub 截图 · 2027-01-02" title="OpenTV · ≈3k 颗星 · GitHub 截图 · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈3k</a>
           </div>
           <a class="preview" href="../media/opentv.webp" data-title="OpenTV" data-source="https://github.com/nexu-io/opentv" data-label="GitHub 项目主页" aria-label="放大查看 · OpenTV">
             <img src="../media/opentv.webp" alt="我为 OpenTV 搭建的地铁站台场景，用双机位演示人物从立柱后出现的镜头，见 PR #689。" width="768" height="768" loading="lazy">
@@ -170,22 +276,22 @@
           <div class="repo-links">
             <a href="https://github.com/nexu-io/opentv#readme" aria-label="OpenTV · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://open-design.ai/studio/short-drama">官网</a>
-            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="opentv" data-mode="pr">56 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="56 个已合并 PR · OpenTV · 截至 2026 年 12 月 28 日" title="56 个已合并 PR · OpenTV · 截至 2026 年 12 月 28 日" data-filter="opentv" data-mode="pr">56 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo plugins" id="repo-plugins">
-          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-official-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,015 GitHub stars" title="NousResearch/hermes-official-plugins · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>1,015</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-official-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,038 颗星 · Git Star Ranking · 2027-01-02" title="Hermes Plugins · 1,038 颗星 · Git Star Ranking · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>1,038</a></div>
           <a class="preview" href="../media/plugins.webp" data-title="Hermes Plugins" data-source="https://github.com/NousResearch/hermes-official-plugins" data-label="GitHub 项目主页" aria-label="放大查看 · Hermes Plugins"><img src="../media/plugins.webp" width="1200" height="600" alt="Nous Research 的 Hermes 官方插件库。" loading="lazy"><svg aria-hidden="true"><use href="#expand"/></svg></a>
           <p>Hermes Agent 官方插件库，支持接入飞书、Lark 等服务。</p>
           <p class="work">我让飞书连接超时后的重试复用正在加载的 SDK，避免重复初始化。</p>
-          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-official-plugins#readme" aria-label="Hermes Plugins · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://github.com/NousResearch/hermes-official-plugins/tree/main/feishu">飞书插件</a><a class="merged" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" data-filter="plugins" data-mode="commit">1 次提交 <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-official-plugins#readme" aria-label="Hermes Plugins · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://github.com/NousResearch/hermes-official-plugins/tree/main/feishu">飞书插件</a><a class="merged" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" aria-label="1 次提交 · Hermes Plugins · 截至 2026 年 12 月 28 日" title="1 次提交 · Hermes Plugins · 截至 2026 年 12 月 28 日" data-filter="plugins" data-mode="commit">1 次提交 <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
         </article>
         <article class="repo mobilecli" id="repo-mobilecli">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobilecli" title="mobile-next/mobilecli">mobilecli <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 354 GitHub stars" title="mobile-next/mobilecli · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>354</a>
+            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 355 颗星 · Git Star Ranking · 2027-01-02" title="mobilecli · 355 颗星 · Git Star Ranking · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>355</a>
           </div>
-          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" aria-label="查看 mobilecli 命令示例">
+          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" title="查看 mobilecli 命令示例">
             <span><i></i><i></i><i></i> mobilecli</span>
             <code><b>$</b> mobilecli devices<br><b>$</b> mobilecli snapshot<br><b>$</b> mobilecli screenshot</code>
           </a>
@@ -194,14 +300,14 @@
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobilecli#readme" aria-label="mobilecli · GitHub README"><img src="../media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://mobilenext.ai">官网</a>
-            <a class="merged" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="mobilecli" data-mode="pr">5 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="5 个已合并 PR · mobilecli · 截至 2026 年 12 月 28 日" title="5 个已合并 PR · mobilecli · 截至 2026 年 12 月 28 日" data-filter="mobilecli" data-mode="pr">5 个已合并 PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
       </div>
     </section>
     <section id="research">
       <div class="heading" id="research-interest"><h2>精选论文</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=zh-CN">谷歌学术 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-      <p id="publications">我曾参与辅助驾驶多模态模型的训练，让模型结合视频和传感器数据，判断驾驶员状态与路况。</p>
+      <p id="publications">在做桌面智能体之前，我参与训练过辅助驾驶模型。我们把视频和传感器数据放在一起，研究驾驶员在做什么、路上又发生了什么。</p>
       <div class="papers">
         <article>
           <a class="preview" href="../media/mmtl-uniad.webp" data-title="MMTL-UniAD" data-source="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg" data-label="原始结构图" aria-label="放大查看 · MMTL-UniAD">
@@ -214,10 +320,11 @@
             <p>我们用一个模型同时识别驾驶员行为、情绪、车辆动作和交通状况。双分支设计把各任务共用的特征和各自需要的特征分开学习。</p>
             <div class="resources">
               <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">论文原文</a>
+              <a href="https://arxiv.org/abs/2504.02264">arXiv</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">代码</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">模型结构图</a>
               <a href="../media/mmtl-uniad.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 次引用">被引 34 次</a>
+              <a href="https://openalex.org/works/W4413146377" aria-label="被引 36 次 · MMTL-UniAD · OpenAlex">被引 36 次</a>
             </div>
           </div>
         </article>
@@ -235,7 +342,7 @@
               <a href="https://github.com/Wenzhuo-Liu/FMDNet">代码</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">模型结构图</a>
               <a href="../media/fmdnet.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 39 次引用">被引 39 次</a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="被引 41 次 · FMDNet · OpenAlex">被引 41 次</a>
             </div>
           </div>
         </article>
@@ -253,25 +360,25 @@
               <a href="https://github.com/YichengQiao/UDM-Net">代码</a>
               <a href="https://github.com/YichengQiao/UDM-Net/blob/main/Main.py">模型实现</a>
               <a href="../media/umd-net.bib" download title="下载 BibTeX 引用">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 次引用">被引 13 次</a>
+              <a href="https://openalex.org/works/W4409473694" aria-label="被引 15 次 · UMD-Net · OpenAlex">被引 15 次</a>
             </div>
           </div>
         </article>
       </div>
-      <p class="source-note">引用数据来自 OpenAlex，统计于 2026 年 12 月 26 日。</p>
+      <p class="source-note">引用数据来自 OpenAlex，统计于 2027 年 1 月 2 日。</p>
     </section>
     <section id="projects">
       <div class="heading"><h2>个人项目</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">全部仓库 <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       <div class="projects">
-        <article class="project">
-          <a class="stage demo" href="../media/airpilot-zh.mp4" aria-label="播放 16 秒的 AirPilot 演示">
+        <article class="project" id="airpilot">
+          <a class="stage demo" href="../media/airpilot-zh.mp4" aria-label="播放演示 0:16 · AirPilot">
             <img src="../media/airpilot-zh.webp" width="1140" height="746" alt="AirPilot 在 Windows 练习便笺里高亮标题输入框">
             <span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 15 9 5 15Z"/></svg>播放演示 <small>0:16</small></span>
           </a>
           <h3><a href="https://github.com/YichengQiao/AirPilot">AirPilot <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">开发中</small></h3>
-          <p>用中文或英文告诉 AirPilot 你想改标题、填内容还是保存便笺。它会先在 Windows 窗口中标出目标，等你确认再动手。</p>
+          <p>“在标题填入周五例会。”演示里，我做的 Windows 助手先标出标题栏，等我确认后再写入，接着指向保存按钮。我可以用中文或英文下指令。</p>
         </article>
-        <article class="project">
+        <article class="project" id="agentic-data">
           <div class="stage results">
             <div class="panel-head"><strong>Qwen3.6-27B · <span>E2</span></strong>
               <a href="https://github.com/YichengQiao/agentic-data-factory/blob/main/docs/EXPERIMENTS.md">实验报告 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -289,10 +396,10 @@
             </div>
           </div>
           <h3><a href="https://github.com/YichengQiao/agentic-data-factory">Agentic Data Factory <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">开发中</small></h3>
-          <p>我用工具调用回放来评估 Agent 的训练效果。在监督微调的基础上加入强化学习，模型在企业模拟题里多做对 1 道，在 τ² 多轮子集上却少做对 3 道。</p>
+          <p>我回放智能体的工具调用，看看训练到底改变了什么。监督微调后再加上强化学习，模型在企业模拟里多做对了 1 道，在 τ² 子集上却少做对了 3 道。</p>
           <p><a class="more" href="https://refundbench.twinklingdove32.chatgpt.site/?lang=zh&amp;ref=github#sandbox">试跑 RefundBench 的 12 个退款测试 <svg aria-hidden="true"><use href="#arrow"/></svg></a></p>
         </article>
-        <article class="project">
+        <article class="project" id="tradingagents">
           <div class="stage skill">
             <div class="terminal">
               <div class="panel-head"><strong><span aria-hidden="true">›_</span> Codex</strong>
@@ -302,9 +409,9 @@
             </div>
           </div>
           <h3><a href="https://github.com/YichengQiao/tradingagents-skill">TradingAgents for Codex <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">开发中</small></h3>
-          <p>我把 TradingAgents 的研究方法接入了 Codex。装好这个 Skill，就能在对话里追溯财报数据、拆解增长来源，或对比多空两种判断的依据。</p>
+          <p>我把 TradingAgents 的研究流程做成了 Codex 技能，用它把增长数据追溯到原始财报，再对照看多和看空各自的依据。</p>
         </article>
-        <article class="project">
+        <article class="project" id="cube">
           <div class="stage puzzle">
             <div class="panel-head"><strong>消除所有正方形</strong>
               <button type="button" class="reset" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>重置</button>
@@ -345,7 +452,7 @@
       </dialog>
     </section>
     <dialog class="sheet" id="changes" aria-labelledby="changes-title">
-      <div class="panel-head"><strong id="changes-title">开源贡献记录</strong><form method="dialog"><button aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="panel-head"><strong id="changes-title">我的开源贡献 · 2026-12-28</strong><form method="dialog"><button aria-label="关闭" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
       <div class="scope" role="group" aria-label="记录类型"><button type="button" data-kind="commit" aria-pressed="true">代码提交</button><button type="button" data-kind="pr" aria-pressed="false">已合并 PR</button></div>
       <div class="filters">
         <select aria-label="仓库">

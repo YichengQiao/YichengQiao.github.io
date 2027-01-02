@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="45" viewBox="0 0 16 15" shape-rendering="crispEdges" role="img" aria-labelledby="title desc">
+<title id="title">Check mark</title><desc id="desc">Stop visited.</desc>
+<g id="check"><path fill="#163d3c" d="M0 3h2V1h2V0h9v2h2v2h1v8h-2v2h-2v1H4v-1H2v-2H0z"/><path fill="#77d492" d="M1 4h2V2h2V1h7v2h2v2h1v6h-2v2h-2v1H5v-1H3v-2H1z"/><path fill="#163d3c" d="M3 7h2v1h1v1h1V8h1V7h1V6h1V5h1V4h2v3h-1v1h-1v1h-1v1H9v1H8v1H6v-1H5v-1H4V9H3z"/></g>
+</svg>

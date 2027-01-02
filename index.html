@@ -3,23 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Yicheng Qiao 乔亦诚 — AI Agents, Startups &amp; Small Teams</title>
-  <meta name="description" content="Yicheng Qiao (乔亦诚) builds AI agents and explores how small teams use AI to run companies. Projects, open source and earlier research on multimodal training.">
+  <title>Yicheng Qiao 乔亦诚 — AirPilot and AI tools for a team of one</title>
+  <meta name="description" content="I’m Yicheng Qiao. I studied AI in the CS PhD program at MSU. Now I’m building an AI startup and my personal brand. Try my AirPilot demo and three open source puzzles.">
   <link rel="canonical" href="https://yichengqiao.github.io/">
   <link rel="alternate" hreflang="zh-CN" href="https://yichengqiao.github.io/zh/">
   <link rel="alternate" hreflang="en" href="https://yichengqiao.github.io/">
   <meta property="og:title" content="Yicheng Qiao 乔亦诚">
-  <meta property="og:description" content="AI agents, startups and companies run by small teams.">
+  <meta property="og:description" content="I’m Yicheng Qiao. I studied AI in the CS PhD program at MSU. Now I’m building an AI startup and my personal brand. Try my AirPilot demo and three open source puzzles.">
   <meta property="og:image" content="https://yichengqiao.github.io/images/yicheng-qiao.jpg?v=300bf924">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yichengqiao.github.io/">
   <link rel="icon" href="favicon.ico?v=yqai" sizes="16x16 32x32 48x48 64x64">
   <link rel="apple-touch-icon" href="media/yq-ai-180.png" sizes="180x180">
-  <link rel="preload" href="media/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="media/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css?v=fig2">
   <script src="theme.js"></script>
   <script defer src="showcase.js?v=activity28"></script>
+  <link rel="stylesheet" href="patrol.css?v=2">
+  <script defer src="patrol.js?v=2"></script>
 </head>
 <body id="top">
   <a class="skip" href="#about-me">Skip to content</a>
@@ -37,13 +37,13 @@
     <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></symbol>
   </svg>
   <header class="wrap">
-    <a class="monogram" href="#top" aria-label="Yicheng Qiao home">YQ<span>.</span></a>
+    <a class="monogram" href="#top" aria-label="YQ. · Yicheng Qiao home">YQ<span>.</span></a>
     <nav aria-label="Main">
       <a href="#open-source">Open source</a>
       <a href="#research">Papers</a>
       <a href="#projects">Projects</a>
     </nav>
-    <a class="language" href="./zh/" lang="zh-CN" hreflang="zh-CN">中文</a>
+    <a class="language" href="./zh/index.html" lang="zh-CN" hreflang="zh-CN">中文</a>
     <button id="theme" hidden type="button" aria-label="Switch color theme">
       <svg class="moon"><use href="#moon"/></svg><svg class="sun"><use href="#sun"/></svg>
     </button>
@@ -51,10 +51,10 @@
   <main class="wrap" id="about-me">
     <div class="intro">
       <div class="bio">
-        <p class="eyebrow"><img src="media/yq-ai.svg" width="28" height="28" alt="">AI agents · Startups · Small teams</p>
+        <p class="eyebrow"><img src="media/yq-ai.svg" width="28" height="28" alt="">AI agents · Building solo</p>
         <h1>Yicheng <em>Qiao</em><span>.</span><small lang="zh-CN">乔亦诚</small></h1>
-        <p class="lead">I build AI agents and explore how small teams can use AI to start and run companies. I contribute to <a href="#repo-hermes">Hermes Agent</a> and <a href="#repo-orca">Orca</a>.</p>
-        <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>Michigan State University (MSU) · CS (AI) PhD — quit</span></p>
+        <p class="lead">I’m building an AI startup and my personal brand. How much can I run solo with AI agents? My Windows assistant <a href="#airpilot">AirPilot</a> shows me where it wants to click, then waits for my OK.</p>
+        <p class="education"><svg aria-hidden="true"><use href="#cap"/></svg><span>I studied AI in the CS PhD program at Michigan State University (MSU).</span></p>
         <nav class="social" aria-label="Contact and profiles">
           <a href="https://github.com/YichengQiao"><img src="media/github.svg" alt="">GitHub</a>
           <a href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en"><img src="media/scholar.svg" alt="">Google Scholar</a>
@@ -69,20 +69,126 @@
     <section id="open-source">
       <div class="heading"><h2>Open source</h2><a class="more" data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">Browse all <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
       <div class="snapshot">
-        <span><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">163 commits</a> · <a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests">119 merged PRs</a> · 8&nbsp;repos</span>
-        <time datetime="2026-12-28T22:16:00+08:00" title="2026-12-28 22:16 UTC+8">GitHub · Dec 28, 2026</time>
+        <span><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits">163 commits in 8 repos</a><a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests">119 merged PRs in 6 repos</a></span>
+        <time datetime="2026-12-28T22:16:00+08:00" title="2026-12-28 22:16 UTC+8">My activity as of Dec 28, 2026</time>
+      </div>
+      <details id="activity-scope" class="stats">
+        <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>See my activity by repository</span><span>Stars on Jan 2, 2027</span></summary>
+        <table aria-describedby="stats-note">
+          <caption class="stat-sr">Repository stars, my merged pull requests and my commits</caption>
+          <thead><tr>
+            <th scope="col">Repository</th>
+            <th scope="col">Stars<time datetime="2027-01-02">2027-01-02</time></th>
+            <th scope="col">My merged PRs<time datetime="2026-12-28">2026-12-28</time></th>
+            <th scope="col">My commits<time datetime="2026-12-28">2026-12-28</time></th>
+          </tr></thead>
+          <tbody>
+            <tr data-project="hermes">
+              <th scope="row"><a href="#repo-hermes" title="NousResearch/hermes-agent">Hermes Agent</a></th>
+              <td><a class="star-count" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · ≈279k stars · GitHub screenshot · 2027-01-02" title="Hermes Agent · ≈279k stars · GitHub screenshot · 2027-01-02">≈279k</a></td>
+              <td><span class="unlisted" aria-hidden="true">—</span><span class="stat-sr">Outside the PR archive</span></td><td><a data-filter="hermes" data-mode="commit" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" aria-label="15 commits · Hermes Agent · as of Dec 28, 2026">15</a></td>
+            </tr>
+            <tr data-project="orca">
+              <th scope="row"><a href="#repo-orca" title="stablyai/orca">Orca</a></th>
+              <td><a class="star-count" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · ≈231k stars · GitHub screenshot · 2027-01-02" title="Orca · ≈231k stars · GitHub screenshot · 2027-01-02">≈231k</a></td>
+              <td><a data-filter="orca" data-mode="pr" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="35 merged PRs · Orca · as of Dec 28, 2026">35</a></td><td><a data-filter="orca" data-mode="commit" href="#repo-orca" aria-label="35 commits · Orca · as of Dec 28, 2026">35</a></td>
+            </tr>
+            <tr data-project="mobile-mcp">
+              <th scope="row"><a href="#repo-mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP</a></th>
+              <td><a class="star-count" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · ≈11.8k stars · GitHub screenshot · 2027-01-02" title="Mobile MCP · ≈11.8k stars · GitHub screenshot · 2027-01-02">≈11.8k</a></td>
+              <td><a data-filter="mobile-mcp" data-mode="pr" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="1 merged PR · Mobile MCP · as of Dec 28, 2026">1</a></td><td><a data-filter="mobile-mcp" data-mode="commit" href="#repo-mobile-mcp" aria-label="1 commit · Mobile MCP · as of Dec 28, 2026">1</a></td>
+            </tr>
+            <tr data-project="deskdive">
+              <th scope="row"><a href="#repo-deskdive" title="lymvista/DeskDive">DeskDive</a></th>
+              <td><a class="star-count" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · ≈7.7k stars · GitHub screenshot · 2027-01-02" title="DeskDive · ≈7.7k stars · GitHub screenshot · 2027-01-02">≈7.7k</a></td>
+              <td><a data-filter="deskdive" data-mode="pr" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="7 merged PRs · DeskDive · as of Dec 28, 2026">7</a></td><td><a data-filter="deskdive" data-mode="commit" href="#repo-deskdive" aria-label="7 commits · DeskDive · as of Dec 28, 2026">7</a></td>
+            </tr>
+            <tr data-project="bob">
+              <th scope="row"><a href="#repo-bob" title="Bndrwe/bob">Bob</a></th>
+              <td><a class="star-count" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · ≈5.8k stars · GitHub screenshot · 2027-01-02" title="Bob · ≈5.8k stars · GitHub screenshot · 2027-01-02">≈5.8k</a></td>
+              <td><a data-filter="bob" data-mode="pr" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="15 merged PRs · Bob · as of Dec 28, 2026">15</a></td><td><a data-filter="bob" data-mode="commit" href="#repo-bob" aria-label="43 commits · Bob · as of Dec 28, 2026">43</a></td>
+            </tr>
+            <tr data-project="opentv">
+              <th scope="row"><a href="#repo-opentv" title="nexu-io/opentv">OpenTV</a></th>
+              <td><a class="star-count" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · ≈3k stars · GitHub screenshot · 2027-01-02" title="OpenTV · ≈3k stars · GitHub screenshot · 2027-01-02">≈3k</a></td>
+              <td><a data-filter="opentv" data-mode="pr" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="56 merged PRs · OpenTV · as of Dec 28, 2026">56</a></td><td><a data-filter="opentv" data-mode="commit" href="#repo-opentv" aria-label="56 commits · OpenTV · as of Dec 28, 2026">56</a></td>
+            </tr>
+            <tr data-project="plugins">
+              <th scope="row"><a href="#repo-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins</a></th>
+              <td><a class="star-count" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,038 stars · Git Star Ranking · 2027-01-02" title="Hermes Plugins · 1,038 stars · Git Star Ranking · 2027-01-02">1,038</a></td>
+              <td><span class="unlisted" aria-hidden="true">—</span><span class="stat-sr">Outside the PR archive</span></td><td><a data-filter="plugins" data-mode="commit" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" aria-label="1 commit · Hermes Plugins · as of Dec 28, 2026">1</a></td>
+            </tr>
+            <tr data-project="mobilecli">
+              <th scope="row"><a href="#repo-mobilecli" title="mobile-next/mobilecli">mobilecli</a></th>
+              <td><a class="star-count" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 355 stars · Git Star Ranking · 2027-01-02" title="mobilecli · 355 stars · Git Star Ranking · 2027-01-02">355</a></td>
+              <td><a data-filter="mobilecli" data-mode="pr" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="5 merged PRs · mobilecli · as of Dec 28, 2026">5</a></td><td><a data-filter="mobilecli" data-mode="commit" href="#repo-mobilecli" aria-label="5 commits · mobilecli · as of Dec 28, 2026">5</a></td>
+            </tr>
+          </tbody>
+          <tfoot><tr>
+            <th scope="row">Total</th>
+            <td></td>
+            <td><a data-filter="" data-mode="pr" href="https://github.com/search?q=author%3AYichengQiao%20is%3Apr%20is%3Amerged%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3Amobile-next%2Fmobilecli&amp;type=pullrequests" aria-label="119 merged PRs in 6 repositories">119</a></td>
+            <td><a data-filter="" data-mode="commit" href="https://github.com/search?q=author%3AYichengQiao%20repo%3ANousResearch%2Fhermes-agent%20repo%3Astablyai%2Forca%20repo%3Amobile-next%2Fmobile-mcp%20repo%3Alymvista%2FDeskDive%20repo%3ABndrwe%2Fbob%20repo%3Anexu-io%2Fopentv%20repo%3ANousResearch%2Fhermes-official-plugins%20repo%3Amobile-next%2Fmobilecli%20sort%3Acommitter-date-desc&amp;type=commits" aria-label="163 commits in 8 repositories">163</a></td>
+          </tr></tfoot>
+        </table>
+        <div id="stats-note">
+          <p>I’ve linked each PR and commit count to my records. The PR archive covers six repositories. A dash means the repository was outside that search.</p>
+          <p>≈ marks rounded star counts from my GitHub screenshot. Git Star Ranking supplied the two other counts for <a href="https://git-star-ranking.com/NousResearch">Hermes Plugins</a> and <a href="https://git-star-ranking.com/mobile-next">mobilecli</a>.</p>
+        </div>
+      </details>
+      <div class="trail" id="bug-trail" data-current="orca">
+        <div class="trail-board">
+          <div class="trail-art" aria-hidden="true"><img class="trail-guide" src="media/patrol-guide.svg" width="78" height="90" alt=""></div>
+          <div class="trail-stops" role="navigation" aria-label="Choose one of my open source fixes">
+            <a id="stop-orca" data-stop="orca" href="#clue-orca"><span><b>01</b> Orca</span></a>
+            <a id="stop-hermes" data-stop="hermes" href="#clue-hermes"><span><b>02</b> Hermes</span></a>
+            <a id="stop-deskdive" data-stop="deskdive" href="#clue-deskdive"><span><b>03</b> DeskDive</span></a>
+          </div>
+        </div>
+        <div class="trail-notes">
+          <div id="clue-orca" class="trail-case">
+            <a class="trail-source" href="https://github.com/stablyai/orca/pull/79196">Orca · #79196 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>Why did “?” get its own message?</h3>
+            <div class="clue fragments" lang="en"><span>Hi</span><span>! What should</span><span>I start</span><span>on</span><span>?</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>How I fixed it</span><span>Hide the fix</span></summary>
+              <p>Empty events split one streamed Grok reply into five messages. I filtered them out before Orca assigned message IDs. <a href="https://github.com/stablyai/orca/pull/79196" data-example="desk">Compare screenshots <small>#79196</small></a></p>
+            </details>
+          </div>
+          <div id="clue-hermes" class="trail-case">
+            <a class="trail-source" href="https://github.com/NousResearch/hermes-agent/commit/be296b2d292102ec080376786ad8930e75568229">Hermes Agent · be296b2d <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>Who turned the unread dot back on?</h3>
+            <div class="clue pulse"><span>Read</span> → No new messages → <span>Unread</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>How I fixed it</span><span>Hide the fix</span></summary>
+              <p>A background heartbeat had marked an already read conversation as unread. I stopped these maintenance events from changing its read status.</p>
+            </details>
+          </div>
+          <div id="clue-deskdive" class="trail-case">
+            <a class="trail-source" href="https://github.com/lymvista/DeskDive/pull/204">DeskDive · #204 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+            <h3>Which “Notes” window should I pick?</h3>
+            <div class="clue twins"><span>Notes</span><span>Notes</span></div>
+            <details>
+              <summary><svg aria-hidden="true"><use href="#chevron"/></svg><span>How I fixed it</span><span>Hide the fix</span></summary>
+              <p>A title isn’t a unique ID. I added a check for duplicate window titles so DeskDive can spot an ambiguous switch.</p>
+            </details>
+          </div>
+          <div aria-live="polite" class="trail-bonus">
+            <a hidden href="#cube">Three fixes found. Try my cube puzzle. <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+          </div>
+        </div>
       </div>
       <div class="featured">
         <article class="repo hermes" id="repo-hermes">
-          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-agent" title="NousResearch/hermes-agent">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · 276,824 GitHub stars" title="NousResearch/hermes-agent · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>276,824</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-agent" title="NousResearch/hermes-agent">Hermes Agent <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-agent/stargazers" aria-label="Hermes Agent · ≈279k stars · GitHub screenshot · 2027-01-02" title="Hermes Agent · ≈279k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈279k</a></div>
           <a class="preview" href="media/hermes.webp" data-title="Hermes Agent" data-source="https://github.com/NousResearch/hermes-agent" data-label="Project on GitHub" aria-label="Enlarge preview · Hermes Agent"><img src="media/hermes.webp" width="1440" height="1039" alt="Hermes Agent showing a conversation and its tool calls."><svg aria-hidden="true"><use href="#expand"/></svg></a>
           <p>An AI agent that remembers your preferences and turns recurring tasks into reusable skills.</p>
           <h4>My fixes · Commits</h4>
           <div class="fixes"><a href="https://github.com/NousResearch/hermes-agent/commit/be296b2d292102ec080376786ad8930e75568229"><svg aria-hidden="true"><use href="#commit"/></svg><span>Keep read chats from showing up as unread</span><small>be296b2d</small><svg aria-hidden="true"><use href="#arrow"/></svg></a><a href="https://github.com/NousResearch/hermes-agent/commit/70af55f7621fdc6f95948320663b36ebe1935764"><svg aria-hidden="true"><use href="#commit"/></svg><span>Recover missed messages after reconnecting</span><small>70af55f7</small><svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-agent#readme" aria-label="Hermes Agent · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://hermesagent.com/">Website</a><a class="merged" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" data-filter="hermes" data-mode="commit">15 commits <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-agent#readme" aria-label="Hermes Agent · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://hermesagent.com/">Website</a><a class="merged" href="https://github.com/NousResearch/hermes-agent/commits/main/?author=YichengQiao" aria-label="15 commits · Hermes Agent · as of Dec 28, 2026" title="15 commits · Hermes Agent · as of Dec 28, 2026" data-filter="hermes" data-mode="commit">15 commits <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
         </article>
         <article class="repo orca" id="repo-orca">
-          <div class="repo-title"><h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · 218,999 GitHub stars" title="stablyai/orca · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>218,999</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/stablyai/orca" title="stablyai/orca">Orca <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/stablyai/orca/stargazers" aria-label="Orca · ≈231k stars · GitHub screenshot · 2027-01-02" title="Orca · ≈231k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈231k</a></div>
           <a class="preview" href="media/orca.webp" data-title="Orca" data-source="https://github.com/stablyai/orca" data-label="Project on GitHub" aria-label="Enlarge Orca preview">
             <img src="media/orca.webp" alt="Orca desktop and mobile clients showing an agent chat and a code change." width="1440" height="993">
             <svg aria-hidden="true"><use href="#expand"/></svg>
@@ -100,7 +206,7 @@
           <div class="repo-links">
             <a href="https://github.com/stablyai/orca#readme" aria-label="Orca · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://orca.dev">Website</a>
-            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="orca" data-mode="pr">35 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/stablyai/orca/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="35 merged PRs · Orca · as of Dec 28, 2026" title="35 merged PRs · Orca · as of Dec 28, 2026" data-filter="orca" data-mode="pr">35 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
       </div>
@@ -108,7 +214,7 @@
         <article class="repo mobile-mcp" id="repo-mobile-mcp">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobile-mcp" title="mobile-next/mobile-mcp">Mobile MCP <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · 11,641 GitHub stars" title="mobile-next/mobile-mcp · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>11,641</a>
+            <a class="stars" href="https://github.com/mobile-next/mobile-mcp/stargazers" aria-label="Mobile MCP · ≈11.8k stars · GitHub screenshot · 2027-01-02" title="Mobile MCP · ≈11.8k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈11.8k</a>
           </div>
           <a class="preview" href="media/mobile-mcp.webp" data-title="Mobile MCP" data-source="https://github.com/mobile-next/mobile-mcp" data-label="Project on GitHub" aria-label="Enlarge figure · Mobile MCP">
             <img src="media/mobile-mcp.webp" alt="An iOS simulator mirrored beside a coding agent in Mobile MCP." width="1600" height="938" loading="lazy">
@@ -119,30 +225,30 @@
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobile-mcp#readme" aria-label="Mobile MCP · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://mobilenext.ai">Website</a>
-            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="mobile-mcp" data-mode="pr">1 merged PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/mobile-next/mobile-mcp/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="1 merged PR · Mobile MCP · as of Dec 28, 2026" title="1 merged PR · Mobile MCP · as of Dec 28, 2026" data-filter="mobile-mcp" data-mode="pr">1 merged PR <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo deskdive" id="repo-deskdive">
           <div class="repo-title">
             <h3><a href="https://github.com/lymvista/DeskDive" title="lymvista/DeskDive">DeskDive <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · 6,795 GitHub stars" title="lymvista/DeskDive · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>6,795</a>
+            <a class="stars" href="https://github.com/lymvista/DeskDive/stargazers" aria-label="DeskDive · ≈7.7k stars · GitHub screenshot · 2027-01-02" title="DeskDive · ≈7.7k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈7.7k</a>
           </div>
           <a class="preview" href="media/deskdive.webp" data-title="DeskDive" data-source="https://github.com/lymvista/DeskDive" data-label="Project on GitHub" aria-label="Enlarge figure · DeskDive">
             <img src="media/deskdive.webp" alt="DeskDive operating a drawing app through the desktop." width="1280" height="720" loading="lazy">
             <svg aria-hidden="true"><use href="#expand"/></svg>
           </a>
           <p>A Rust tool that lets AI agents control desktop apps on Windows, macOS and Linux.</p>
-          <p class="work">I fixed ambiguous window switching and made setup diagnostics distinguish a Python version mismatch from a missing package.</p>
+          <p class="work">I added a <a href="#clue-deskdive">duplicate title check</a> for window switching. I also made setup diagnostics distinguish a Python version mismatch from a missing package.</p>
           <div class="repo-links">
             <a href="https://github.com/lymvista/DeskDive#readme" aria-label="DeskDive · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://deskdive.dev/">Website</a>
-            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="deskdive" data-mode="pr">7 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/lymvista/DeskDive/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="7 merged PRs · DeskDive · as of Dec 28, 2026" title="7 merged PRs · DeskDive · as of Dec 28, 2026" data-filter="deskdive" data-mode="pr">7 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo bob" id="repo-bob">
           <div class="repo-title">
             <h3><a href="https://github.com/Bndrwe/bob" title="Bndrwe/bob">Bob <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · 4,507 GitHub stars" title="Bndrwe/bob · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>4,507</a>
+            <a class="stars" href="https://github.com/Bndrwe/bob/stargazers" aria-label="Bob · ≈5.8k stars · GitHub screenshot · 2027-01-02" title="Bob · ≈5.8k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈5.8k</a>
           </div>
           <a class="preview" href="media/bob.webp" data-title="Bob" data-source="https://github.com/Bndrwe/bob" data-label="Project on GitHub" aria-label="Enlarge figure · Bob">
             <img src="media/bob.webp" alt="A sphere and a metal cube rendered by Bob for its rendering comparison." width="640" height="480" loading="lazy">
@@ -153,13 +259,13 @@
           <div class="repo-links">
             <a href="https://github.com/Bndrwe/bob#readme" aria-label="Bob · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://github.com/bndrwe/bob/releases/latest">Releases</a>
-            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="bob" data-mode="pr">15 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/Bndrwe/bob/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="15 merged PRs · Bob · as of Dec 28, 2026" title="15 merged PRs · Bob · as of Dec 28, 2026" data-filter="bob" data-mode="pr">15 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo opentv" id="repo-opentv">
           <div class="repo-title">
             <h3><a href="https://github.com/nexu-io/opentv" title="nexu-io/opentv">OpenTV <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · 2,756 GitHub stars" title="nexu-io/opentv · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>2,756</a>
+            <a class="stars" href="https://github.com/nexu-io/opentv/stargazers" aria-label="OpenTV · ≈3k stars · GitHub screenshot · 2027-01-02" title="OpenTV · ≈3k stars · GitHub screenshot · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>≈3k</a>
           </div>
           <a class="preview" href="media/opentv.webp" data-title="OpenTV" data-source="https://github.com/nexu-io/opentv" data-label="Project on GitHub" aria-label="Enlarge figure · OpenTV">
             <img src="media/opentv.webp" alt="The subway platform I built for a two-camera reveal in OpenTV, merged in PR #689." width="768" height="768" loading="lazy">
@@ -170,22 +276,22 @@
           <div class="repo-links">
             <a href="https://github.com/nexu-io/opentv#readme" aria-label="OpenTV · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://open-design.ai/studio/short-drama">Website</a>
-            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="opentv" data-mode="pr">56 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/nexu-io/opentv/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="56 merged PRs · OpenTV · as of Dec 28, 2026" title="56 merged PRs · OpenTV · as of Dec 28, 2026" data-filter="opentv" data-mode="pr">56 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
         <article class="repo plugins" id="repo-plugins">
-          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-official-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,015 GitHub stars" title="NousResearch/hermes-official-plugins · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>1,015</a></div>
+          <div class="repo-title"><h3><a href="https://github.com/NousResearch/hermes-official-plugins" title="NousResearch/hermes-official-plugins">Hermes Plugins <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3><a class="stars" href="https://github.com/NousResearch/hermes-official-plugins/stargazers" aria-label="Hermes Plugins · 1,038 stars · Git Star Ranking · 2027-01-02" title="Hermes Plugins · 1,038 stars · Git Star Ranking · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>1,038</a></div>
           <a class="preview" href="media/plugins.webp" data-title="Hermes Plugins" data-source="https://github.com/NousResearch/hermes-official-plugins" data-label="Project on GitHub" aria-label="Enlarge preview · Hermes Plugins"><img src="media/plugins.webp" width="1200" height="600" alt="Hermes Official Plugins by Nous Research." loading="lazy"><svg aria-hidden="true"><use href="#expand"/></svg></a>
           <p>Official integrations for Hermes Agent, including Feishu and Lark.</p>
           <p class="work">When a Feishu connection times out, the next attempt now shares the SDK load already in progress.</p>
-          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-official-plugins#readme" aria-label="Hermes Plugins · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://github.com/NousResearch/hermes-official-plugins/tree/main/feishu">Feishu</a><a class="merged" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" data-filter="plugins" data-mode="commit">1 commit <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
+          <div class="repo-links"><a href="https://github.com/NousResearch/hermes-official-plugins#readme" aria-label="Hermes Plugins · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a><a href="https://github.com/NousResearch/hermes-official-plugins/tree/main/feishu">Feishu</a><a class="merged" href="https://github.com/NousResearch/hermes-official-plugins/commits/main/?author=YichengQiao" aria-label="1 commit · Hermes Plugins · as of Dec 28, 2026" title="1 commit · Hermes Plugins · as of Dec 28, 2026" data-filter="plugins" data-mode="commit">1 commit <svg aria-hidden="true"><use href="#chevron"/></svg></a></div>
         </article>
         <article class="repo mobilecli" id="repo-mobilecli">
           <div class="repo-title">
             <h3><a href="https://github.com/mobile-next/mobilecli" title="mobile-next/mobilecli">mobilecli <svg aria-hidden="true"><use href="#arrow"/></svg></a></h3>
-            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 354 GitHub stars" title="mobile-next/mobilecli · GitHub Stars"><svg aria-hidden="true"><use href="#star"/></svg>354</a>
+            <a class="stars" href="https://github.com/mobile-next/mobilecli/stargazers" aria-label="mobilecli · 355 stars · Git Star Ranking · 2027-01-02" title="mobilecli · 355 stars · Git Star Ranking · 2027-01-02"><svg aria-hidden="true"><use href="#star"/></svg>355</a>
           </div>
-          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" aria-label="Example commands from the mobilecli README">
+          <a class="commands" href="https://github.com/mobile-next/mobilecli#readme" title="Example commands from the mobilecli README">
             <span><i></i><i></i><i></i> mobilecli</span>
             <code><b>$</b> mobilecli devices<br><b>$</b> mobilecli snapshot<br><b>$</b> mobilecli screenshot</code>
           </a>
@@ -194,14 +300,14 @@
           <div class="repo-links">
             <a href="https://github.com/mobile-next/mobilecli#readme" aria-label="mobilecli · GitHub README"><img src="media/github.svg" width="16" height="16" alt="">GitHub</a>
             <a href="https://mobilenext.ai">Website</a>
-            <a class="merged" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" data-filter="mobilecli" data-mode="pr">5 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
+            <a class="merged" href="https://github.com/mobile-next/mobilecli/pulls?q=is%3Apr+is%3Amerged+author%3AYichengQiao" aria-label="5 merged PRs · mobilecli · as of Dec 28, 2026" title="5 merged PRs · mobilecli · as of Dec 28, 2026" data-filter="mobilecli" data-mode="pr">5 merged PRs <svg aria-hidden="true"><use href="#chevron"/></svg></a>
           </div>
         </article>
       </div>
     </section>
     <section id="research">
       <div class="heading" id="research-interest"><h2>Selected papers</h2><a class="more" href="https://scholar.google.com/citations?user=6En0pjMAAAAJ&amp;hl=en">Google Scholar <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
-      <p id="publications">I trained multimodal models that combine video and sensor data to understand drivers and the road ahead.</p>
+      <p id="publications">Before I worked on desktop agents, I trained models to read the road. We combined video and sensor data to study what drivers do and what’s happening around them.</p>
       <div class="papers">
         <article>
           <a class="preview" href="media/mmtl-uniad.webp" data-title="MMTL-UniAD" data-source="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg" data-label="Original figure" aria-label="Enlarge figure · MMTL-UniAD">
@@ -214,10 +320,11 @@
             <p>We trained one model to recognize driver behavior, emotion, vehicle maneuvers and traffic conditions together. Two branches separate what the tasks share from what each needs on its own.</p>
             <div class="resources">
               <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Liu_MMTL-UniAD_A_Unified_Framework_for_Multimodal_and_Multi-Task_Learning_in_CVPR_2025_paper.html">Paper</a>
+              <a href="https://arxiv.org/abs/2504.02264">arXiv</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD">Code</a>
               <a href="https://github.com/Wenzhuo-Liu/MMTL-UniAD/blob/main/framework.jpg">Architecture</a>
               <a href="media/mmtl-uniad.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4413146377" aria-label="MMTL-UniAD · OpenAlex · 34 citations">Cited by 34</a>
+              <a href="https://openalex.org/works/W4413146377" aria-label="Cited by 36 · MMTL-UniAD · OpenAlex">Cited by 36</a>
             </div>
           </div>
         </article>
@@ -235,7 +342,7 @@
               <a href="https://github.com/Wenzhuo-Liu/FMDNet">Code</a>
               <a href="https://github.com/Wenzhuo-Liu/FMDNet/blob/main/architecture.PNG">Architecture</a>
               <a href="media/fmdnet.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4401246724" aria-label="FMDNet · OpenAlex · 39 citations">Cited by 39</a>
+              <a href="https://openalex.org/works/W4401246724" aria-label="Cited by 41 · FMDNet · OpenAlex">Cited by 41</a>
             </div>
           </div>
         </article>
@@ -253,25 +360,25 @@
               <a href="https://github.com/YichengQiao/UDM-Net">Code</a>
               <a href="https://github.com/YichengQiao/UDM-Net/blob/main/Main.py">Model implementation</a>
               <a href="media/umd-net.bib" download title="Download BibTeX">BibTeX <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-              <a href="https://openalex.org/works/W4409473694" aria-label="UMD-Net · OpenAlex · 13 citations">Cited by 13</a>
+              <a href="https://openalex.org/works/W4409473694" aria-label="Cited by 15 · UMD-Net · OpenAlex">Cited by 15</a>
             </div>
           </div>
         </article>
       </div>
-      <p class="source-note">Citation counts from OpenAlex, December 26, 2026.</p>
+      <p class="source-note">Citation counts from OpenAlex, January 2, 2027.</p>
     </section>
     <section id="projects">
       <div class="heading"><h2>Personal projects</h2><a class="more" href="https://github.com/YichengQiao?tab=repositories">All repositories <svg aria-hidden="true"><use href="#arrow"/></svg></a></div>
       <div class="projects">
-        <article class="project">
-          <a class="stage demo" href="media/airpilot-en.mp4" aria-label="Play the 16-second AirPilot demo">
+        <article class="project" id="airpilot">
+          <a class="stage demo" href="media/airpilot-en.mp4" aria-label="Play demo 0:16 · AirPilot">
             <img src="media/airpilot-en.webp" width="1140" height="746" alt="AirPilot highlights the title field in a Windows practice note">
             <span><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 3 15 9 5 15Z"/></svg>Play demo <small>0:16</small></span>
           </a>
           <h3><a href="https://github.com/YichengQiao/AirPilot">AirPilot <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">In development</small></h3>
-          <p>Ask AirPilot in English or Chinese to edit a title or save a note in a Windows app. AirPilot highlights the target and waits for your approval before it acts.</p>
+          <p>“Fill Title with Weekly review.” In this Windows demo, my assistant highlights the field, waits for approval and fills it in. Then it points to Save. I can give it instructions in English or Chinese.</p>
         </article>
-        <article class="project">
+        <article class="project" id="agentic-data">
           <div class="stage results">
             <div class="panel-head"><strong>Qwen3.6-27B · <span>E2</span></strong>
               <a href="https://github.com/YichengQiao/agentic-data-factory/blob/main/docs/EXPERIMENTS.md">Experiment log <svg aria-hidden="true"><use href="#arrow"/></svg></a>
@@ -289,10 +396,10 @@
             </div>
           </div>
           <h3><a href="https://github.com/YichengQiao/agentic-data-factory">Agentic Data Factory <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">In development</small></h3>
-          <p>I replay tool calls to see how training changes an agent’s behavior. After fine-tuning, reinforcement learning helped on the enterprise simulation but hurt on the τ² subset.</p>
+          <p>I replay tool calls to check how training changes an agent’s behavior. After supervised fine-tuning, adding reinforcement learning solved one more task in the enterprise simulation but three fewer on the τ² subset.</p>
           <p><a class="more" href="https://refundbench.twinklingdove32.chatgpt.site/?ref=github#sandbox">Try 12 refund tests in RefundBench <svg aria-hidden="true"><use href="#arrow"/></svg></a></p>
         </article>
-        <article class="project">
+        <article class="project" id="tradingagents">
           <div class="stage skill">
             <div class="terminal">
               <div class="panel-head"><strong><span aria-hidden="true">›_</span> Codex</strong>
@@ -302,9 +409,9 @@
             </div>
           </div>
           <h3><a href="https://github.com/YichengQiao/tradingagents-skill">TradingAgents for Codex <svg aria-hidden="true"><use href="#arrow"/></svg></a><small class="status">In development</small></h3>
-          <p>I built a Codex skill that brings the latest TradingAgents research methods into a chat. Ask it to trace a company’s growth back to its filings or compare bull and bear cases.</p>
+          <p>I turned the TradingAgents research workflow into a Codex skill. I use it to trace a growth claim back to a filing and compare the evidence for the bull and bear cases.</p>
         </article>
-        <article class="project">
+        <article class="project" id="cube">
           <div class="stage puzzle">
             <div class="panel-head"><strong>Break every square</strong>
               <button type="button" class="reset" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4v6h6M3 10a9 9 0 1 1 1 7"/></svg>Reset</button>
@@ -345,7 +452,7 @@
       </dialog>
     </section>
     <dialog class="sheet" id="changes" aria-labelledby="changes-title">
-      <div class="panel-head"><strong id="changes-title">Open source contributions</strong><form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
+      <div class="panel-head"><strong id="changes-title">My contributions · Dec 28, 2026</strong><form method="dialog"><button aria-label="Close" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5 19 19M5 19 19 5"/></svg></button></form></div>
       <div class="scope" role="group" aria-label="Record type"><button type="button" data-kind="commit" aria-pressed="true">Commits</button><button type="button" data-kind="pr" aria-pressed="false">Merged PRs</button></div>
       <div class="filters">
         <select aria-label="Repository">
